@@ -1,0 +1,42 @@
+{
+  "source": "FC/FC_25/SM_FC_25_A.glb",
+  "sha256": "a722346e18465635b921f0c8e283be191fec00a9f8127554b9c5386cfc9a81e8",
+  "triangles": 580,
+  "slots": [
+    "OAK",
+    "GLOW",
+    "BR"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -0.201,
+      -0.201,
+      0.0
+    ],
+    [
+      0.201,
+      0.201,
+      0.88
+    ]
+  ],
+  "size_wdh_m": [
+    0.402,
+    0.402,
+    0.88
+  ],
+  "type_id": "FC_25",
+  "variant": "A",
+  "pivot": "base_center",
+  "zone_weight_bp": [
+    2032,
+    2415,
+    3325,
+    2228
+  ],
+  "parts_manifest": "FC/FC_25/parts.json",
+  "parts_sha256": "36d27a3227170c94f189c91e845ca7e2f88202108ebcad41ea1e22a649ec5564",
+  "topology_sha256": "bb5c3c0650e68618fe4fe2e4432d697bcd2437cdec50f0036c64cff8374585e5"
+}

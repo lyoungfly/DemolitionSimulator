@@ -1,0 +1,44 @@
+{
+  "source": "WH/WH_22/SM_WH_22_A.glb",
+  "sha256": "52b3bebbefe1737d4a005709c250902d1e1e9b43d6013dd2a0df2be338361e4e",
+  "triangles": 1056,
+  "slots": [
+    "STEEL",
+    "WS",
+    "GR",
+    "PA",
+    "GLAZE"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -3.2,
+      -2.0,
+      0.0
+    ],
+    [
+      3.2,
+      2.0,
+      2.4
+    ]
+  ],
+  "size_wdh_m": [
+    6.4,
+    4.0,
+    2.4
+  ],
+  "type_id": "WH_22",
+  "variant": "A",
+  "pivot": "base_center",
+  "zone_weight_bp": [
+    2590,
+    2232,
+    3004,
+    2174
+  ],
+  "parts_manifest": "WH/WH_22/parts.json",
+  "parts_sha256": "62ff3eda05445c92591c6f9f0b55c45969d48e8e6cbfc9228248b30836e2f780",
+  "topology_sha256": "b5548364050480375a5cb7dd1a1b784b2a6425508e72faef1bdd416ccec2bab5"
+}

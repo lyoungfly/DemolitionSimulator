@@ -1,0 +1,48 @@
+{
+  "source": "BM/BM_08/SM_BM_08_R40.glb",
+  "sha256": "507939c14c183243e1ae244c0cab0a95eb37e42bfab482c67e61c039d736c06b",
+  "triangles": 552,
+  "slots": [
+    "GL"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -34.20503380491674,
+      -5.885570232877349,
+      0.0
+    ],
+    [
+      34.20503380491674,
+      5.885570232877349,
+      1.5013872115341051
+    ]
+  ],
+  "size_wdh_m": [
+    68.41006760983348,
+    11.771140465754698,
+    1.5013872115341051
+  ],
+  "type_id": "BM_08",
+  "variant": "R40",
+  "pivot": "base_center",
+  "zone_weight_bp": [
+    2369,
+    2087,
+    2057,
+    3487
+  ],
+  "parts_manifest": "BM/BM_08/parts_R40.json",
+  "parts_sha256": "58f6e70b65588eb8e4952f0de8b7274f073559f290c0d34deb9c4ca65e7dd1f3",
+  "topology_sha256": "28c6ac03edcfb47149f90db803055cfef80d18cc37d9b23b385749d1d7dc2132",
+  "offset_m": [
+    0.06592838995865336,
+    -39.717874365634216,
+    15.755555555555556
+  ],
+  "zone_index": 40,
+  "panel_count": 69,
+  "thickness_m": 0.03876
+}

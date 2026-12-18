@@ -1,0 +1,40 @@
+{
+  "source": "FC/FC_15/SM_FC_15_A.glb",
+  "sha256": "6a904c53f579d05467bacd46e40479d7fc19267b167a2de9eeca1495f7317a50",
+  "triangles": 8340,
+  "slots": [
+    "TILE"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -2.3333333333333335,
+      -0.41,
+      0.0
+    ],
+    [
+      2.3333333333333335,
+      0.41,
+      0.877
+    ]
+  ],
+  "size_wdh_m": [
+    4.666666666666667,
+    0.82,
+    0.877
+  ],
+  "type_id": "FC_15",
+  "variant": "A",
+  "pivot": "base_center",
+  "zone_weight_bp": [
+    2495,
+    2496,
+    2506,
+    2503
+  ],
+  "parts_manifest": "FC/FC_15/parts.json",
+  "parts_sha256": "76a45087e24b1707bdd16d9d19441095e386ffaa117c01a4c2cdc543b57f1caa",
+  "topology_sha256": "072088a0141a1a215d62e5af43c6a58346ebf06b9a86778a4773f1f5e9ff41b4"
+}

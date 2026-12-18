@@ -1,0 +1,52 @@
+{
+  "source": "FC/FC_23/SM_FC_23_A.glb",
+  "sha256": "d5addfdf9a41f4603ada2d175986677db0bdc4490438b8c1af40a93938f36c26",
+  "triangles": 70016,
+  "slots": [
+    "POLY",
+    "GOLD",
+    "BLUE",
+    "RED",
+    "DRAGON",
+    "JADE",
+    "BR",
+    "LAC",
+    "INK",
+    "MA"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -2.9,
+      -2.9,
+      -2.4
+    ],
+    [
+      2.9,
+      2.9,
+      0.0
+    ]
+  ],
+  "size_wdh_m": [
+    5.8,
+    5.8,
+    2.4
+  ],
+  "type_id": "FC_23",
+  "variant": "A",
+  "pivot": "suspension",
+  "zone_weight_bp": [
+    1075,
+    2020,
+    1808,
+    2172,
+    1848,
+    1077
+  ],
+  "parts_manifest": "FC/FC_23/parts.json",
+  "parts_sha256": "493192952e614d7847475aa213e70e2d37feeea9a65e17ee80a6bb784b5965a7",
+  "topology_sha256": "6cea1c0226a0d37ef46decdb02c4505b93bd3d7054ebd3f604dafbada71d980e",
+  "sides": 8
+}

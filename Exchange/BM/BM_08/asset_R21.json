@@ -1,0 +1,48 @@
+{
+  "source": "BM/BM_08/SM_BM_08_R21.glb",
+  "sha256": "00e9e6d82ef5f18a7f9138cfd366ac466ef568375e0be4f00c513533840fcfea",
+  "triangles": 552,
+  "slots": [
+    "GL"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -2.832653745655332,
+      -29.31162928145219,
+      0.0
+    ],
+    [
+      2.8326537456553353,
+      29.31162928145219,
+      0.06098022528027869
+    ]
+  ],
+  "size_wdh_m": [
+    5.665307491310667,
+    58.62325856290438,
+    0.06098022528027869
+  ],
+  "type_id": "BM_08",
+  "variant": "R21",
+  "pivot": "base_center",
+  "zone_weight_bp": [
+    2847,
+    2228,
+    2032,
+    2893
+  ],
+  "parts_manifest": "BM/BM_08/parts_R21.json",
+  "parts_sha256": "65a43c0f4609f2af4490fe98a12109c2fcfa21410a843cdf94689605d5c71832",
+  "topology_sha256": "28c6ac03edcfb47149f90db803055cfef80d18cc37d9b23b385749d1d7dc2132",
+  "offset_m": [
+    26.163053836690153,
+    5.08549621091133,
+    20.2
+  ],
+  "zone_index": 21,
+  "panel_count": 69,
+  "thickness_m": 0.03876
+}

@@ -1,0 +1,44 @@
+{
+  "source": "BM/BM_10/SM_BM_10_A.glb",
+  "sha256": "3fd3badcbd1756118c666698761908c7f5ec0c645404b79af5d8a0fbcfb8e89f",
+  "triangles": 3804,
+  "slots": [
+    "LS",
+    "MA",
+    "DARK",
+    "GLAZE",
+    "STEEL"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -2.895070943440744,
+      -0.239,
+      0.0
+    ],
+    [
+      2.895070943440744,
+      0.6343632373943855,
+      16.0
+    ]
+  ],
+  "size_wdh_m": [
+    5.790141886881488,
+    0.8733632373943855,
+    16.0
+  ],
+  "type_id": "BM_10",
+  "variant": "A",
+  "pivot": "outer_arc",
+  "zone_weight_bp": [
+    2279,
+    2277,
+    2764,
+    2680
+  ],
+  "parts_manifest": "BM/BM_10/parts.json",
+  "parts_sha256": "9229207054e0677d74b1d2d56ebf7f83dcb921eb615966bdb8596763e8f1c8c5",
+  "topology_sha256": "c6ccd249bb8f84e6e63db78fc786c3ebdd32e1dd28270d0c1d786249bf1744b3"
+}

@@ -1,0 +1,43 @@
+{
+  "source": "WH/WH_09/SM_WH_09_C.glb",
+  "sha256": "bd44e8deb7f758422ad45d28280db9d84586be6a9d9cb7bb4d77a4ff3972e87b",
+  "triangles": 3500,
+  "slots": [
+    "WS",
+    "PA"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -1.834497722955852,
+      -0.3128775375136428,
+      0.0
+    ],
+    [
+      1.834497722955852,
+      0.7124635724602264,
+      6.1
+    ]
+  ],
+  "size_wdh_m": [
+    3.668995445911704,
+    1.0253411099738692,
+    6.1
+  ],
+  "type_id": "WH_09",
+  "variant": "C",
+  "pivot": "facade_lower",
+  "zone_weight_bp": [
+    1988,
+    1527,
+    1909,
+    2403,
+    2173
+  ],
+  "parts_manifest": "WH/WH_09/parts_C.json",
+  "parts_sha256": "9234154e11123c86d2bfa32fdabd879f2b01f730653de6560a7ba68a4b1cf2e6",
+  "topology_sha256": "c0102bf5fd509e63dd094fcba44562baf7bdd1b4af60a30488ed21b620f0976b",
+  "crown": "curve"
+}

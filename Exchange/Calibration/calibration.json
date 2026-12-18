@@ -1,0 +1,119 @@
+{
+  "assets": [
+    {
+      "source": "Calibration/SM_Calibration_1m.glb",
+      "sha256": "574f90b53efdb6e89721a8982b4b49536f9bdc3ff124f12d05ec100f77a9d497",
+      "triangles": 12,
+      "slots": [
+        "CAL"
+      ],
+      "source_unit": "m",
+      "source_axis": "glTF RH Y-up (u,h,-v)",
+      "exporter": "Demolition / Blender 5.1.2",
+      "bounds_m": [
+        [
+          -0.5,
+          -0.5,
+          0.0
+        ],
+        [
+          0.5,
+          0.5,
+          1.0
+        ]
+      ],
+      "size_wdh_m": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "source": "Calibration/SM_Normal_PositiveY_Front.glb",
+      "sha256": "ad6f958e95be8128de797d740d63f5cccf7f63a7085117ec7d5deaffa63bda34",
+      "triangles": 160,
+      "slots": [
+        "CAL",
+        "YEL",
+        "RED"
+      ],
+      "source_unit": "m",
+      "source_axis": "glTF RH Y-up (u,h,-v)",
+      "exporter": "Demolition / Blender 5.1.2",
+      "bounds_m": [
+        [
+          -0.5,
+          -0.081,
+          0.0
+        ],
+        [
+          0.65,
+          0.0,
+          1.0
+        ]
+      ],
+      "size_wdh_m": [
+        1.15,
+        0.081,
+        1.0
+      ]
+    },
+    {
+      "source": "Calibration/SM_TestCase.glb",
+      "sha256": "d5b51712e0fc242551b095f7c733af632e3803978331e269e63ce6d620b46686",
+      "triangles": 408,
+      "slots": [
+        "PA",
+        "GL"
+      ],
+      "source_unit": "m",
+      "source_axis": "glTF RH Y-up (u,h,-v)",
+      "exporter": "Demolition / Blender 5.1.2",
+      "bounds_m": [
+        [
+          -0.46,
+          -0.255,
+          0.0
+        ],
+        [
+          0.46,
+          0.255,
+          1.28
+        ]
+      ],
+      "size_wdh_m": [
+        0.92,
+        0.51,
+        1.28
+      ]
+    },
+    {
+      "source": "Calibration/SM_Scale_180cm.glb",
+      "sha256": "f55e0d3731e0e76ed83edd52176f81dd77cbeaa3210e9ecb4cb29afa53e06164",
+      "triangles": 4404,
+      "slots": ["FAB","YEL","DARK","RUB","LEATHER","SAND"],
+      "source_unit": "m",
+      "source_axis": "glTF RH Y-up (u,h,-v)",
+      "exporter": "Demolition / Blender 5.1.2",
+      "bounds_m": [[-0.347,-0.1655,0],[0.347,0.1655,1.8]],
+      "size_wdh_m": [0.694,0.331,1.8]
+    }
+  ],
+  "one_metre": "100 cm in UE",
+  "source": "u,v,h",
+  "gltf": "u,h,-v",
+  "ue_cm": "100*(v,u,h)",
+  "front": "-v / +Z glTF / -X UE",
+  "right_marker": "+u yellow arrow, upper left red stud",
+  "normal": "GLB tangent +Y. Separate DirectX map already flipped.",
+  "test_position_uvh_m": [
+    1,
+    2,
+    3
+  ],
+  "expected_ue_cm": [
+    200,
+    100,
+    300
+  ]
+}

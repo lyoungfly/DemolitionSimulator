@@ -1,0 +1,53 @@
+{
+  "source": "WH/WH_22/SM_WH_22_B.glb",
+  "sha256": "5e5e9d7c21395c93f5e063bf0074c5a0f9c64be0a4ee5c4f2348b8c169474840",
+  "triangles": 3232,
+  "slots": [
+    "STEEL",
+    "WS",
+    "GR",
+    "PA",
+    "GLAZE",
+    "GOLD",
+    "USA_Mast"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -5.872,
+      -2.0,
+      0.0
+    ],
+    [
+      3.2,
+      6.938000000000001,
+      10.48270463962876
+    ]
+  ],
+  "size_wdh_m": [
+    9.072,
+    8.938,
+    10.48270463962876
+  ],
+  "type_id": "WH_22",
+  "variant": "B",
+  "pivot": "roof_band",
+  "zone_weight_bp": [
+    8537,
+    831,
+    541,
+    66,
+    25
+  ],
+  "parts_manifest": "WH/WH_22/parts_B.json",
+  "parts_sha256": "ed45efd4f2dc85725ad0c12e476c6c89b023168c7ff0fc3c613b8fb610b2d591",
+  "topology_sha256": "72b6e2a3b5eebedcda30c381022b00ccaae4ab6c7e3d08861046c93d69e66c98",
+  "flagpole": true,
+  "aim_local_m": [
+    0,
+    0.54,
+    1.366
+  ]
+}

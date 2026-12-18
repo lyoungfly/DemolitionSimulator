@@ -1,0 +1,45 @@
+{
+  "source": "WH/WH_16/SM_WH_16_A.glb",
+  "sha256": "49d0a0a67640e4b9a5220d3ca662b3437ebe4a8ba2ed2afe48eae9c12887d1b2",
+  "triangles": 16740,
+  "slots": [
+    "GL",
+    "PA",
+    "CLOTH",
+    "GOLD",
+    "BR"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -1.0253922554160066,
+      -0.37748060727139515,
+      -0.011978915103085595
+    ],
+    [
+      1.0253922554160066,
+      0.0685,
+      4.308839365412132
+    ]
+  ],
+  "size_wdh_m": [
+    2.0507845108320133,
+    0.44598060727139516,
+    4.320818280515218
+  ],
+  "type_id": "WH_16",
+  "variant": "A",
+  "pivot": "window_sill",
+  "zone_weight_bp": [
+    2377,
+    1894,
+    1560,
+    1545,
+    2624
+  ],
+  "parts_manifest": "WH/WH_16/parts.json",
+  "parts_sha256": "ed658933869767804e4dc0e3360bc92b49437f863d61576bfc56318828b755a0",
+  "topology_sha256": "031b3f00fe50f3fddc8f1225f4d26bedf18269fb9b5c51ca09025c953c4b6b4a"
+}

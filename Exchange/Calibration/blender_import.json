@@ -1,0 +1,68 @@
+{
+  "blender": "5.1.2",
+  "files": {
+    "Calibration/SM_Calibration_1m.glb": "574f90b53efdb6e89721a8982b4b49536f9bdc3ff124f12d05ec100f77a9d497",
+    "Calibration/SM_Normal_PositiveY_Front.glb": "ad6f958e95be8128de797d740d63f5cccf7f63a7085117ec7d5deaffa63bda34",
+    "BM/BM_13/SM_BM_13_A.glb": "f8b458d1a58326e12d2e65f50fc4bd7440743b933f5bdba23cd5402471e5576f",
+    "BM/BM_01/Parts/BM_01_Z06.glb": "1ceebe8474183e21ee75774c5288098ab3d76f475a4b5e4baa63a8db61f16a88",
+    "Equipment/SM_Excavator_Preview.glb": "7903c6381d96fd8e2270987a60492ee24fd38b0a8d0578c9bb827ee3009bc389",
+    "WH/WH_17/SM_WH_17_A.glb": "71e2b1a12df85a6e390a193f040deea4a1c27f2803703f4eab6062f298a3582d",
+    "WH/WH_13/Parts/WH_13_Z03.glb": "d03d0505d2e836f700cf8ceb9b154ca4f6f5d58a70a2f32311e57623e43a5e7c",
+    "FC/FC_27/SM_FC_27_A.glb": "5cef101503d90425a6535dbae19883fbc6d88afb2a07194edc59c1f4987bd1a3",
+    "FC/FC_13/Parts/FC_13_Z03.glb": "6e69f32fa122ac7881592ced82cb4365d861a02c41d58bfac8abbf7a1e05eea1",
+    "FC/FC_18/Parts/FC_18_Z02.glb": "a68b64933d21ccfbe86691debbdac457ac654ade08b1e64cd79bb51a3a7e14d4",
+    "FC/FC_21/SM_FC_21_A.glb": "2c4dc14b413c9c9e88b1db24920a09034c4e52d754f1d03f922babeca5f45f39"
+  },
+  "poses": [
+    {
+      "local_deg": [
+        0,
+        33,
+        -103,
+        -40
+      ],
+      "max_tip_error_m": 2.9802322387695312e-08
+    },
+    {
+      "local_deg": [
+        61,
+        46,
+        -88,
+        -32
+      ],
+      "max_tip_error_m": 9.000103992546499e-07
+    },
+    {
+      "local_deg": [
+        -53,
+        54,
+        -111,
+        20
+      ],
+      "max_tip_error_m": 1.7520115919946514e-06
+    }
+  ],
+  "SM_Calibration_1m": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "SM_BM_13_A": [
+    0.7570000290870667,
+    0.2840000092983246,
+    1.1230000257492065
+  ],
+  "SM_WH_17_A": [
+    1.8289999961853027,
+    1.218999981880188,
+    0.8259999752044678
+  ],
+  "SM_FC_21_A": [
+    1.6200000047683716,
+    1.4704999923706055,
+    1.725000023841858
+  ],
+  "status": "PASS",
+  "images_loaded": 90,
+  "scope": "Native Blender glTF import, independent rigid kinematics and calibration only. No UE test."
+}

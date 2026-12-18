@@ -1,0 +1,47 @@
+{
+  "source": "FC/FC_14/SM_FC_14_F11.glb",
+  "sha256": "dde1d0a25ac17aee4e56498c4a195f618e82b23d2f5e1be280b342a2dc33414e",
+  "triangles": 27368,
+  "slots": [
+    "TILE",
+    "RED",
+    "JADE",
+    "GOLD"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -2.538503847923146,
+      -0.169,
+      -0.217131380083865
+    ],
+    [
+      2.6294909747292405,
+      5.217852313751232,
+      2.2221708621093015
+    ]
+  ],
+  "size_wdh_m": [
+    5.167994822652386,
+    5.386852313751231,
+    2.4393022421931665
+  ],
+  "type_id": "FC_14",
+  "variant": "F11",
+  "pivot": "eave_midpoint",
+  "zone_weight_bp": [
+    4206,
+    2808,
+    2001,
+    985
+  ],
+  "parts_manifest": "FC/FC_14/parts_F11.json",
+  "parts_sha256": "56fb6a19c4483ca5303785bd485edfc98b4822b3293b67680d269342b52f4e2c",
+  "topology_sha256": "d6d655e743f5105b22d3a4d62cc10de8c699c57f54dd42ae75d2a7db48e213dc",
+  "centre_m": 27.967509025270758,
+  "rolled_courses": 23,
+  "side": "long",
+  "sector": 11
+}

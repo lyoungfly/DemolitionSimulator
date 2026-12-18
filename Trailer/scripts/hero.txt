@@ -1,0 +1,4 @@
+carry diesel
+seat
+orbit hero 111 82 -12 1050
+orbit hero_alt 111 -145 -95 1120

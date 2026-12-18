@@ -1,0 +1,302 @@
+[
+  {
+    "source": "Equipment/UpgradeA/SM_Fist_R.glb",
+    "sha256": "51b1e181aab521901132632e797541df3293b3ab473d97bea27b4c4070d07e6f",
+    "triangles": 7008,
+    "slots": [
+      "Hide",
+      "RUB",
+      "DARK",
+      "YEL"
+    ],
+    "source_unit": "m",
+    "source_axis": "glTF RH Y-up (u,h,-v)",
+    "exporter": "Demolition / Blender 5.1.2",
+    "bounds_m": [
+      [
+        -0.0700000027556734,
+        -0.05167257184903225,
+        -0.04971021607482951
+      ],
+      [
+        0.06789048165390317,
+        0.06815046549659909,
+        0.05233206988254303
+      ]
+    ],
+    "size_wdh_m": [
+      0.13789048440957657,
+      0.11982303734563134,
+      0.10204228595737254
+    ]
+  },
+  {
+    "source": "Equipment/UpgradeA/SM_Forearm_R.glb",
+    "sha256": "1c12eaf0ff383aaebea048050cf5955ca7e6aba9ac2666ec8f7e30fc71795fa5",
+    "triangles": 5628,
+    "slots": [
+      "Twill",
+      "DARK",
+      "YEL",
+      "EDGE",
+      "RUB",
+      "Hide"
+    ],
+    "source_unit": "m",
+    "source_axis": "glTF RH Y-up (u,h,-v)",
+    "exporter": "Demolition / Blender 5.1.2",
+    "bounds_m": [
+      [
+        -0.42538678695999316,
+        -0.07969874705746245,
+        -0.09154073259076612
+      ],
+      [
+        0.007000003534358755,
+        0.08223013992520306,
+        0.07019296959697298
+      ]
+    ],
+    "size_wdh_m": [
+      0.4323867904943519,
+      0.1619288869826655,
+      0.16173370218773908
+    ]
+  },
+  {
+    "source": "Equipment/UpgradeA/SM_Fist_L.glb",
+    "sha256": "7453941d97c77905d7903f6318ebdf9cf7ac910a14b055b5ecf50191f57cfe76",
+    "triangles": 7008,
+    "slots": [
+      "Hide",
+      "RUB",
+      "DARK",
+      "YEL"
+    ],
+    "source_unit": "m",
+    "source_axis": "glTF RH Y-up (u,h,-v)",
+    "exporter": "Demolition / Blender 5.1.2",
+    "bounds_m": [
+      [
+        -0.0700000027556734,
+        -0.06815046549659909,
+        -0.04971021607482951
+      ],
+      [
+        0.06789048165390317,
+        0.05167257184903225,
+        0.05233206988254303
+      ]
+    ],
+    "size_wdh_m": [
+      0.13789048440957657,
+      0.11982303734563134,
+      0.10204228595737254
+    ]
+  },
+  {
+    "source": "Equipment/UpgradeA/SM_Forearm_L.glb",
+    "sha256": "694b0130730e4ec4ef759b13febb9aa4bc5ae91d9553fd06d05773767d61df95",
+    "triangles": 5628,
+    "slots": [
+      "Twill",
+      "DARK",
+      "YEL",
+      "EDGE",
+      "RUB",
+      "Hide"
+    ],
+    "source_unit": "m",
+    "source_axis": "glTF RH Y-up (u,h,-v)",
+    "exporter": "Demolition / Blender 5.1.2",
+    "bounds_m": [
+      [
+        -0.42538678695999316,
+        -0.08223013992520306,
+        -0.09154073259076612
+      ],
+      [
+        0.007000003534358755,
+        0.07969874705746245,
+        0.07019296959697298
+      ]
+    ],
+    "size_wdh_m": [
+      0.4323867904943519,
+      0.1619288869826655,
+      0.16173370218773908
+    ]
+  },
+  {
+    "source": "Equipment/UpgradeA/SM_Grip_R.glb",
+    "sha256": "632816168606986c20c4898f991c9d9a9bed7bc93fabb06e8ea38c859a59726f",
+    "triangles": 7008,
+    "slots": [
+      "Hide",
+      "RUB",
+      "DARK",
+      "YEL"
+    ],
+    "source_unit": "m",
+    "source_axis": "glTF RH Y-up (u,h,-v)",
+    "exporter": "Demolition / Blender 5.1.2",
+    "bounds_m": [
+      [
+        -0.0699000014605069,
+        -0.05167257184903225,
+        -0.04971021607482951
+      ],
+      [
+        0.06789048165390317,
+        0.06815046549659909,
+        0.05233206988254303
+      ]
+    ],
+    "size_wdh_m": [
+      0.13779048311441006,
+      0.11982303734563134,
+      0.10204228595737254
+    ]
+  },
+  {
+    "source": "Equipment/UpgradeA/SM_Shard_Glass.glb",
+    "sha256": "47925cfa05bc630641db6e55b922e3028e14e0883972802b3d9dbe5bd0677174",
+    "triangles": 96,
+    "slots": [
+      "GL",
+      "EDGE"
+    ],
+    "source_unit": "m",
+    "source_axis": "glTF RH Y-up (u,h,-v)",
+    "exporter": "Demolition / Blender 5.1.2",
+    "bounds_m": [
+      [
+        -0.061889643719049627,
+        -0.00634818548834489,
+        -0.024995115617985904
+      ],
+      [
+        0.06327995883398374,
+        0.006839885593041011,
+        0.02523366880968569
+      ]
+    ],
+    "size_wdh_m": [
+      0.12516960255303336,
+      0.0131880710813859,
+      0.05022878442767159
+    ]
+  },
+  {
+    "source": "Equipment/UpgradeA/SM_Shard_Wood.glb",
+    "sha256": "8449c561d466bd6fff1ce2ccdd557ac1a99e313acf59d4267b1ed99ee4bdc860",
+    "triangles": 44,
+    "slots": [
+      "OAK"
+    ],
+    "source_unit": "m",
+    "source_axis": "glTF RH Y-up (u,h,-v)",
+    "exporter": "Demolition / Blender 5.1.2",
+    "bounds_m": [
+      [
+        -0.073485,
+        -0.009945490598406994,
+        -0.013954968035097576
+      ],
+      [
+        0.07502448493588464,
+        0.008441490598406994,
+        0.012298968035097578
+      ]
+    ],
+    "size_wdh_m": [
+      0.14850948493588462,
+      0.018386981196813985,
+      0.026253936070195154
+    ]
+  },
+  {
+    "source": "Equipment/UpgradeA/SM_Shard_Rock.glb",
+    "sha256": "8c5655c59867972fb57b10775fc8e237ab15840b81b0eff947dd6997fbf92192",
+    "triangles": 52,
+    "slots": [
+      "HM"
+    ],
+    "source_unit": "m",
+    "source_axis": "glTF RH Y-up (u,h,-v)",
+    "exporter": "Demolition / Blender 5.1.2",
+    "bounds_m": [
+      [
+        -0.04245078620743795,
+        -0.028355228514607176,
+        -0.03328074474151109
+      ],
+      [
+        0.04261913675848604,
+        0.023895490150612004,
+        0.02659966050864212
+      ]
+    ],
+    "size_wdh_m": [
+      0.085069922965924,
+      0.05225071866521918,
+      0.05988040525015321
+    ]
+  },
+  {
+    "source": "Equipment/UpgradeA/SM_Shard_Tile.glb",
+    "sha256": "5e87dffcc06153e37df71dc65dab53abd1704e5f07be03407b73083fbd24fc6d",
+    "triangles": 36,
+    "slots": [
+      "GLAZE"
+    ],
+    "source_unit": "m",
+    "source_axis": "glTF RH Y-up (u,h,-v)",
+    "exporter": "Demolition / Blender 5.1.2",
+    "bounds_m": [
+      [
+        -0.04862757720782471,
+        -0.013119583342579438,
+        -0.03536345987433561
+      ],
+      [
+        0.04971996765527294,
+        0.010338788744661698,
+        0.03570096846407382
+      ]
+    ],
+    "size_wdh_m": [
+      0.09834754486309764,
+      0.023458372087241136,
+      0.07106442833840942
+    ]
+  },
+  {
+    "source": "Equipment/UpgradeA/SM_Shard_Foil.glb",
+    "sha256": "9c97f31a7ee3a00bf7a6707261542acf5f676f4f66ca1c542ef392a7b797920a",
+    "triangles": 44,
+    "slots": [
+      "GOLD"
+    ],
+    "source_unit": "m",
+    "source_axis": "glTF RH Y-up (u,h,-v)",
+    "exporter": "Demolition / Blender 5.1.2",
+    "bounds_m": [
+      [
+        -0.035144999999999996,
+        -0.0025392741953379557,
+        -0.022449296404287406
+      ],
+      [
+        0.035881275404118736,
+        0.002155274195337956,
+        0.01978529640428741
+      ]
+    ],
+    "size_wdh_m": [
+      0.07102627540411874,
+      0.0046945483906759115,
+      0.04223459280857482
+    ]
+  }
+]

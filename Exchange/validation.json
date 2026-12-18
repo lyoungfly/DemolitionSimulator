@@ -1,0 +1,210 @@
+{
+  "economy": {
+    "types": 70,
+    "instances": 1052,
+    "usd": 1938140,
+    "gold": 193814,
+    "tier4_targets": 292,
+    "tools_total_gold": 6660,
+    "levels": {
+      "BM": {
+        "types": 21,
+        "instances": 308,
+        "usd": 692300,
+        "gold": 69230,
+        "tier4_targets": 187
+      },
+      "WH": {
+        "types": 22,
+        "instances": 184,
+        "usd": 349010,
+        "gold": 34901,
+        "tier4_targets": 60
+      },
+      "FC": {
+        "types": 27,
+        "instances": 560,
+        "usd": 896830,
+        "gold": 89683,
+        "tier4_targets": 45
+      }
+    }
+  },
+  "grid": {
+    "triangles": 3312,
+    "ribs": 5106,
+    "glass_sections": 48,
+    "rib_sections": 48
+  },
+  "metric": "21 types: profile, metric bounds, grid, treads and placement",
+  "landmark_checks": {
+    "WH": {
+      "south_columns": 6,
+      "north_front": 4,
+      "returns": 4,
+      "tall_windows": 3,
+      "chandeliers": 3
+    },
+    "FC": {
+      "columns": 72,
+      "gold": 6,
+      "roof_sectors": 72,
+      "processions": 8,
+      "beasts_per_train": 10,
+      "inscription": "太和殿",
+      "tablet_uv": "front, upright",
+      "height_m": 35.05
+    }
+  },
+  "assembly": {
+    "levels": {
+      "BM": {
+        "prototypes": 127,
+        "zones": 532,
+        "max_bounds_error_m": 0.0,
+        "backgrounds": 12,
+        "static_files": 13
+      },
+      "WH": {
+        "prototypes": 31,
+        "zones": 152,
+        "max_bounds_error_m": 0.0,
+        "backgrounds": 111,
+        "static_files": 16
+      },
+      "FC": {
+        "prototypes": 72,
+        "zones": 320,
+        "max_bounds_error_m": 0.0,
+        "backgrounds": 608,
+        "static_files": 23
+      }
+    },
+    "prototypes": 230,
+    "zones": 1004,
+    "calibration_zones": 4,
+    "calibration_error_m": 0.0,
+    "max_bounds_error_m": 0.0
+  },
+  "equipment": {
+    "equipment": 9,
+    "boom_m": 3.8,
+    "stick_m": 2.65,
+    "tip_radius_m": 1.05,
+    "teeth": 5,
+    "calibration": "m, +Z glTF front, +X right"
+  },
+  "textures": {
+    "materials": 62,
+    "png": 193
+  },
+  "blender_import": {
+    "blender": "5.1.2",
+    "samples": 11,
+    "poses": 3,
+    "max_tip_error_m": 1.7520115919946514e-06
+  },
+  "renders": [
+    {
+      "name": "bm_01_south_portico.png",
+      "size": [
+        1600,
+        900
+      ],
+      "sha256": "5eda27d8ea822b7116054204a589ed6c23f0e3e41245c0f867469def73f1d7c0"
+    },
+    {
+      "name": "bm_02_great_court.png",
+      "size": [
+        1600,
+        900
+      ],
+      "sha256": "f57cb0db7fc44c162ea1279feb2461fbf2b8aab783ec612770284c951989c443"
+    },
+    {
+      "name": "bm_03_hero_exhibits.png",
+      "size": [
+        1600,
+        900
+      ],
+      "sha256": "6bbfc70f995f7b095eaffb10cb5717ef6e632ebef34edd7810d0eaaefec3892a"
+    },
+    {
+      "name": "bm_04_fracture_exploded.png",
+      "size": [
+        1600,
+        900
+      ],
+      "sha256": "75d2feb7a8c79ccc850daeb733d84f7a5b85621d3ec0a193931bcfc5cbda7144"
+    },
+    {
+      "name": "tools_01_lineup.png",
+      "size": [
+        1600,
+        900
+      ],
+      "sha256": "1a5d4316c82a563040281062c16fe373f3a2c1b45e0b460402500a4722d8381b"
+    },
+    {
+      "name": "wh_01_south_portico.png",
+      "size": [
+        1600,
+        900
+      ],
+      "sha256": "9401336b5dcd7718f6924f44e45986ba8f7c0a9c1dd430d5417eef77bd79082c"
+    },
+    {
+      "name": "wh_02_north_portico.png",
+      "size": [
+        1600,
+        900
+      ],
+      "sha256": "574dda5e825aa8bfd26e7c9ea8e7d157faa051ad415d24fe8d1ce6ea99a0eef4"
+    },
+    {
+      "name": "wh_03_interiors.png",
+      "size": [
+        1600,
+        900
+      ],
+      "sha256": "fa5ac78274898cabb3af960f70c39048bbe0883a010756832f50cd47fc4d24c9"
+    },
+    {
+      "name": "fc_01_front_facade.png",
+      "size": [
+        1600,
+        900
+      ],
+      "sha256": "057c86e94633fb75d170acac6d29e496178557fabf036499f0c606e3da2c7bfc"
+    },
+    {
+      "name": "fc_02_roof_dougong_detail.png",
+      "size": [
+        1600,
+        900
+      ],
+      "sha256": "723d6c409cae824073d90669dedf62386127a8fe99c290ab97f032b5dd040dbb"
+    },
+    {
+      "name": "fc_03_throne_and_bronzes.png",
+      "size": [
+        1600,
+        900
+      ],
+      "sha256": "85e046eb6f4638f116434181cb0e6ec06679901df01631dc2f50e09e5ca7801d"
+    },
+    {
+      "name": "wh_fc_04_fracture_exploded.png",
+      "size": [
+        1600,
+        900
+      ],
+      "sha256": "f113143f8714d451906db84e9a753ea1eae032d88c1bbbfdaf9f1b93ee5ee8fc"
+    }
+  ],
+  "status": "PASS",
+  "glb_total": 1303,
+  "glb_passed": 1303,
+  "errors": [],
+  "scope": "GLB topology, per-shell winding and volume, metric control points, assembly, prices, PBR. No UE simulation or cross-shell intersection test."
+}

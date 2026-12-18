@@ -1,0 +1,9 @@
+carry iron
+fly palace 105 -6020 -115 297 -3700 158 1340 -4570 -35 423 -320 -105 1650 77 78
+hand lamp FC.Taihe.FC_25.0001 1 56 149 4 18
+hand lattice FC.Taihe.FC_12.0001 2 94 179 5 24 43
+hand crane FC.Taihe.FC_18.0001 3 125 211 3 31 -61
+hand throne FC.Taihe.FC_21.0001 3 165 210 -3 -55 -107
+buy 4
+seat
+bucket wave FC.Taihe.FC_01.0025 492 60 -25 8

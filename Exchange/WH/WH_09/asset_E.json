@@ -1,0 +1,46 @@
+{
+  "source": "WH/WH_09/SM_WH_09_E.glb",
+  "sha256": "7600089d703131903bd188f79762a67c8da3a26b824b0b9455e99abe45200670",
+  "triangles": 3600,
+  "slots": [
+    "WS",
+    "OAK",
+    "LAC",
+    "BR",
+    "GLAZE"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -1.834497722955852,
+      -0.18532737156945167,
+      -0.040000000000000036
+    ],
+    [
+      1.834497722955852,
+      0.7124635724602264,
+      6.1
+    ]
+  ],
+  "size_wdh_m": [
+    3.668995445911704,
+    0.8977909440296781,
+    6.14
+  ],
+  "type_id": "WH_09",
+  "variant": "E",
+  "pivot": "facade_lower",
+  "zone_weight_bp": [
+    1866,
+    1812,
+    1492,
+    2535,
+    2295
+  ],
+  "parts_manifest": "WH/WH_09/parts_E.json",
+  "parts_sha256": "6680e9801575f59b2d15906bcd4e0f9c7cc166e3a3c95ae8d35912fef8e21455",
+  "topology_sha256": "b514305b4e58289b8a7e5def6dff1c85a59a64bcbfeb0ef13d2ed6571229eacc",
+  "crown": "portal"
+}

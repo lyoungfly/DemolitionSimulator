@@ -1,0 +1,21 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.9",
+  "Category": "Games",
+  "Description": "Demolition Simulator",
+  "Modules": [
+    { "Name": "DemolitionSimulator", "Type": "Runtime", "LoadingPhase": "Default" },
+    { "Name": "DemolitionSimulatorEditor", "Type": "Editor", "LoadingPhase": "Default" }
+  ],
+  "Plugins": [
+    { "Name": "Fab", "Enabled": false },
+    { "Name": "AndroidFileServer", "Enabled": false },
+    { "Name": "EnhancedInput", "Enabled": true },
+    { "Name": "GeometryCollectionPlugin", "Enabled": true },
+    { "Name": "Fracture", "Enabled": true, "TargetAllowList": ["Editor"] },
+    { "Name": "PythonScriptPlugin", "Enabled": true, "TargetAllowList": ["Editor"] },
+    { "Name": "EditorScriptingUtilities", "Enabled": true, "TargetAllowList": ["Editor"] },
+    { "Name": "Interchange", "Enabled": true },
+    { "Name": "InterchangeEditor", "Enabled": true, "TargetAllowList": ["Editor"] }
+  ]
+}

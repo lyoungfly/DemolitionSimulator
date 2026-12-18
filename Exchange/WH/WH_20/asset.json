@@ -1,0 +1,45 @@
+{
+  "source": "WH/WH_20/SM_WH_20_A.glb",
+  "sha256": "2ec9048b1afb5eea0dbea571f1bc5ac1a55f7eae965dcb413a5ba49138d4a43b",
+  "triangles": 18832,
+  "slots": [
+    "LAC",
+    "BR",
+    "GOLD",
+    "PA",
+    "INK"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -0.775,
+      -1.15,
+      0.0
+    ],
+    [
+      0.775,
+      1.15,
+      1.67
+    ]
+  ],
+  "size_wdh_m": [
+    1.55,
+    2.3,
+    1.67
+  ],
+  "type_id": "WH_20",
+  "variant": "A",
+  "pivot": "base_center",
+  "zone_weight_bp": [
+    2876,
+    2342,
+    1945,
+    1389,
+    1448
+  ],
+  "parts_manifest": "WH/WH_20/parts.json",
+  "parts_sha256": "9745a230bff50fede48f5a6f64854bcdcdc443ccb7ca01a23adf8b5795d5384d",
+  "topology_sha256": "fdf3f411aba892042e44a60e297263a9c3545ba00dc9a7bca2ea496d12bad31d"
+}

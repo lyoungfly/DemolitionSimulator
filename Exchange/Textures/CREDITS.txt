@@ -1,0 +1,4 @@
+T_GD_* incorporates the reprojected and height-filtered inscription from Rosetta Stone.JPG
+© Hans Hillewaert | https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG
+Adapted texture maps distributed under CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0/
+Normal maps use tangent +Y. ORM is linear occlusion, roughness, metallic. BaseColor is sRGB.

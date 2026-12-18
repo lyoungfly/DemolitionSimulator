@@ -1,0 +1,43 @@
+{
+  "source": "WH/WH_18/SM_WH_18_B.glb",
+  "sha256": "bb776db3d802845709d3f8525b26dbf1b88ee2149c8f5664fd1b2b8cd8a553e1",
+  "triangles": 13224,
+  "slots": [
+    "OAK",
+    "DUSK",
+    "GOLD",
+    "BR"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -0.5,
+      -0.09,
+      0.0
+    ],
+    [
+      0.5,
+      0.0,
+      1.38
+    ]
+  ],
+  "size_wdh_m": [
+    1.0,
+    0.09,
+    1.38
+  ],
+  "type_id": "WH_18",
+  "variant": "B",
+  "pivot": "back_lower",
+  "zone_weight_bp": [
+    2532,
+    2466,
+    2474,
+    2528
+  ],
+  "parts_manifest": "WH/WH_18/parts_B.json",
+  "parts_sha256": "0d1341d928a6e9747576707bef6d44697616cf39517f72bcaa6ab95e59ebab9a",
+  "topology_sha256": "ec6fa445515b907c00598d3df2e3aee8af3b4bf8470d428d79a21be00892edd8"
+}

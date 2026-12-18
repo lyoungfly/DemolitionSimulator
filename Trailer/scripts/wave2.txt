@@ -1,0 +1,3 @@
+carry diesel
+seat
+bucket rise FC.Taihe.FC_01.0025 504 60 -23 10

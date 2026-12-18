@@ -1,0 +1,8 @@
+* text=auto
+*.ps1 text eol=crlf
+*.py text eol=lf
+*.png binary
+*.jpg binary
+# Preserve the catalog byte stream used for the save-game source hash.
+/docs/MODULE_CATALOG.json -text
+Exchange/**/*.json -text

@@ -1,0 +1,45 @@
+{
+  "source": "WH/WH_17/SM_WH_17_A.glb",
+  "sha256": "71e2b1a12df85a6e390a193f040deea4a1c27f2803703f4eab6062f298a3582d",
+  "triangles": 41420,
+  "slots": [
+    "OAK",
+    "LAC",
+    "LEATHER",
+    "BR"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -0.9145,
+      -0.6095,
+      0.0
+    ],
+    [
+      0.9145,
+      0.6095,
+      0.826
+    ]
+  ],
+  "size_wdh_m": [
+    1.829,
+    1.219,
+    0.826
+  ],
+  "type_id": "WH_17",
+  "variant": "A",
+  "pivot": "base_center",
+  "zone_weight_bp": [
+    1959,
+    2317,
+    657,
+    845,
+    2266,
+    1956
+  ],
+  "parts_manifest": "WH/WH_17/parts.json",
+  "parts_sha256": "4f3e37d6d77fb96c1f48b99839a11b98f82f3e50573faca7a99013cdb7908e1a",
+  "topology_sha256": "61cf785c3d3b3d366ebd6e6e21d5b5cc9777ccbffee02799edfaac5c2ae2d31a"
+}

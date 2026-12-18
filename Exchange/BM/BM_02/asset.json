@@ -1,0 +1,44 @@
+{
+  "source": "BM/BM_02/SM_BM_02_A.glb",
+  "sha256": "3108a06fd23674c889d92ff62e4af483e460f273d35dd7e3e2e058473f5e190a",
+  "triangles": 30284,
+  "slots": [
+    "LS"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -1.156,
+      -0.998,
+      0.0
+    ],
+    [
+      1.156,
+      0.998,
+      13.716
+    ]
+  ],
+  "size_wdh_m": [
+    2.312,
+    1.996,
+    13.716
+  ],
+  "type_id": "BM_02",
+  "variant": "A",
+  "pivot": "base_center",
+  "zone_weight_bp": [
+    833,
+    1723,
+    2112,
+    2154,
+    1547,
+    1631
+  ],
+  "parts_manifest": "BM/BM_02/parts.json",
+  "parts_sha256": "54e879a3afaf73af3410b0a212bd1f4271ed76b587364afd5520572e346dab7c",
+  "topology_sha256": "b1f141b087c399b04e9581f0ea6bef237a32444945154e4b04789f4a4b0f3511",
+  "shaft_diameter_m": 1.524,
+  "flutes": 24
+}

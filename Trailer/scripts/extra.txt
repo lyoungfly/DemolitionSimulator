@@ -1,0 +1,4 @@
+carry diesel
+seat
+orbit loader 111 65 -21 1080
+orbit other 111 -132 -85 1100

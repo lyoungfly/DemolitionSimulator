@@ -1,0 +1,2 @@
+hand flame FC.Taihe.FC_25.0001 1 57 0 6 20
+hand ritual FC.Taihe.FC_26.0001 1 95 0 5 19 33 47

@@ -1,0 +1,44 @@
+{
+  "source": "FC/FC_18/SM_FC_18_A.glb",
+  "sha256": "700a0a9b31c3e43af78dd4eafd05fae0636ee34a1322cce7852975dcbf0cb71c",
+  "triangles": 23304,
+  "slots": [
+    "VERDIGRIS",
+    "BR",
+    "INK",
+    "PAT"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -0.56,
+      -0.23,
+      0.0
+    ],
+    [
+      0.56,
+      0.23,
+      1.85
+    ]
+  ],
+  "size_wdh_m": [
+    1.12,
+    0.46,
+    1.85
+  ],
+  "type_id": "FC_18",
+  "variant": "A",
+  "pivot": "base_center",
+  "zone_weight_bp": [
+    154,
+    1065,
+    7693,
+    769,
+    319
+  ],
+  "parts_manifest": "FC/FC_18/parts.json",
+  "parts_sha256": "343d761574f757eecc926e79040bb5f700c803fc896307af6299b0984a264f7d",
+  "topology_sha256": "923d066ede172f6633b609d913bcb9ceb57b16f63d42bf90c3f8ee097e8435cc"
+}

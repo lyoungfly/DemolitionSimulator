@@ -1,0 +1,55 @@
+{
+  "source": "FC/FC_21/SM_FC_21_A.glb",
+  "sha256": "2c4dc14b413c9c9e88b1db24920a09034c4e52d754f1d03f922babeca5f45f39",
+  "triangles": 135500,
+  "slots": [
+    "GOLD",
+    "RED",
+    "OAK",
+    "BROCADE",
+    "DRAGON",
+    "LAC",
+    "BR",
+    "INK"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -0.81,
+      -0.973,
+      0.0
+    ],
+    [
+      0.81,
+      0.49749999999999994,
+      1.725
+    ]
+  ],
+  "size_wdh_m": [
+    1.62,
+    1.4705,
+    1.725
+  ],
+  "type_id": "FC_21",
+  "variant": "A",
+  "pivot": "base_center",
+  "zone_weight_bp": [
+    1570,
+    1104,
+    1848,
+    2574,
+    1449,
+    1455
+  ],
+  "parts_manifest": "FC/FC_21/parts.json",
+  "parts_sha256": "87ebf3ace9e2a7ec22a2f48d162ebda20ab788ff5c608d011b21b94d318a3f6b",
+  "topology_sha256": "373eb6e2b95b16f5e022295c3a3470c386f8b6d9f0006685db88d48ca5a0cec0",
+  "armrest_dragons": 13,
+  "footrest_m": [
+    0.705,
+    0.42,
+    0.3
+  ]
+}

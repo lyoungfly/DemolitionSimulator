@@ -1,0 +1,46 @@
+{
+  "source": "WH/WH_09/SM_WH_09_D.glb",
+  "sha256": "43921316f935efe7ebbdf62abbe16944103c485f6a196b9d2a56ce065161ed1b",
+  "triangles": 3600,
+  "slots": [
+    "WS",
+    "OAK",
+    "LAC",
+    "BR",
+    "GLAZE"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -1.825,
+      -0.33949999999999997,
+      -0.040000000000000036
+    ],
+    [
+      1.825,
+      0.45,
+      6.1
+    ]
+  ],
+  "size_wdh_m": [
+    3.65,
+    0.7895,
+    6.14
+  ],
+  "type_id": "WH_09",
+  "variant": "D",
+  "pivot": "facade_lower",
+  "zone_weight_bp": [
+    1819,
+    1885,
+    1409,
+    2610,
+    2277
+  ],
+  "parts_manifest": "WH/WH_09/parts_D.json",
+  "parts_sha256": "89cacc667d17b8d73986701dd15c41475c1eee6a1ce5c8e3d33dfd6c8c943842",
+  "topology_sha256": "b514305b4e58289b8a7e5def6dff1c85a59a64bcbfeb0ef13d2ed6571229eacc",
+  "crown": "door"
+}

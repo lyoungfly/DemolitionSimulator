@@ -1,0 +1,43 @@
+{
+  "source": "WH/WH_01/SM_WH_01_A.glb",
+  "sha256": "9c36ecadbfc5e818861b96eac418ebcd27ee3876b4701d91a9d28a2055f20f58",
+  "triangles": 25196,
+  "slots": [
+    "WS"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -0.8647244094488187,
+      -0.746535433070866,
+      0.0
+    ],
+    [
+      0.8647244094488187,
+      0.746535433070866,
+      10.65
+    ]
+  ],
+  "size_wdh_m": [
+    1.7294488188976374,
+    1.493070866141732,
+    10.65
+  ],
+  "type_id": "WH_01",
+  "variant": "A",
+  "pivot": "base_center",
+  "zone_weight_bp": [
+    799,
+    1979,
+    2157,
+    1931,
+    1641,
+    1493
+  ],
+  "parts_manifest": "WH/WH_01/parts.json",
+  "parts_sha256": "bf980d3b308643ed0e766f23ab489aad5b6259349aaf6e1c3aced4ded46f0e2d",
+  "topology_sha256": "4280832ccb5267a81b150ba2fd0121fe22909bd65b8428ea2dd78fbc1ec051a6",
+  "shaft_diameter_m": 1.14
+}

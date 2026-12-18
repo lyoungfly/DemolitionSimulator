@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>拆迁模拟器 2.0　/　实机审片</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{--paper:#ecf1f3;--muted:#a4b3bd;--line:#2d3b44;--gold:#ffd16e;--jade:#6be5d3;margin:0;color:var(--paper);background:#0c1217;font:15px/1.65 "Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif}
+main,header,footer{width:min(94%,1660px);margin:auto}
+a{color:var(--jade);text-decoration:none}a:hover{text-decoration:underline}button{font:inherit;cursor:pointer;color:inherit}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+header,nav,.row,footer,.controls{display:flex;align-items:center;justify-content:space-between;gap:18px}
+header{padding:20px 0;border-bottom:1px solid var(--line)}nav{gap:26px}nav a{color:#c3cdd3;font-size:14px}
+.brand{font-weight:bold;letter-spacing:.09em;color:var(--paper);font-size:19px;white-space:nowrap}.brand:hover{text-decoration:none}
+.brand:before{content:"";display:inline-block;transform:skew(-22deg);height:16px;width:21px;margin:0 13px 0 4px;background:repeating-linear-gradient(90deg,var(--gold) 0 5px,transparent 5px 8px)}
+.brand span{color:var(--gold);font:700 15px Consolas,monospace;letter-spacing:.03em}
+h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(24px,2vw,34px);letter-spacing:.01em;line-height:1.3}h2{font-size:25px}h3{font-size:18px}
+.sub,p,footer{color:var(--muted)}.kicker,.num{font:600 13px/1.4 Consolas,monospace;letter-spacing:.11em;color:var(--gold)}
+.kicker{display:block;margin-bottom:6px}.headline{padding:23px 0 18px}
+.pill{display:inline-flex;align-items:center;border:1px solid #4b606b;padding:7px 16px;border-radius:5px;font-size:14px;font-weight:600;background:#17232a;color:var(--paper);white-space:nowrap}
+.pill:hover,.pick:hover{background:#23333c;text-decoration:none}.primary{color:#10201f;background:var(--jade);border-color:var(--jade)}.primary:hover{background:#9bf4e6}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) clamp(248px,21vw,340px);gap:18px}
+.frame,.split{display:block;position:relative;overflow:hidden;aspect-ratio:16/9;background:#141f26;border-radius:6px}
+.frame{cursor:zoom-in}.frame img,.split img,.pick img,.ring img,.board img{display:block;width:100%;height:100%;object-fit:contain}
+.rail{display:grid;grid-template-rows:repeat(7,minmax(0,1fr));min-height:0;gap:6px;position:relative}
+.pick{width:100%;background:#121c23;display:flex;align-items:center;gap:12px;padding:7px;text-align:left;border:1px solid transparent;border-radius:5px;min-height:0}
+.pick img{width:38%;height:auto;max-height:100%;object-fit:contain;border-radius:3px;flex-shrink:0}
+.pick[aria-current=true]{background:#1e2e34;border-color:var(--jade)}.pick[aria-current=true] small{color:var(--jade)}
+.pick small{display:block;font-size:12px;color:var(--muted);white-space:nowrap}.pick strong{font-size:clamp(13px,1.05vw,17px);white-space:nowrap;line-height:1.4}
+.caption{align-items:flex-start;padding:16px 0 21px}.caption p{max-width:880px;color:#c2cdd4}.controls{gap:10px;flex-shrink:0}.controls button{min-width:41px;justify-content:center}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.facts div{background:#111b22;padding:15px 22px}.facts b{font-size:23px;display:block;color:var(--jade);font-variant-numeric:tabular-nums}.facts span{font-size:13px;color:var(--muted)}
+section+section{margin-top:42px;border-top:1px solid var(--line);padding-top:29px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}.duo p,.note{margin:6px 0 15px}.duo .row{margin:14px 0;flex-wrap:wrap}
+.board{display:block;overflow:hidden;border:1px solid var(--line);border-radius:6px}.board img{height:auto}
+.split>img{position:absolute;inset:0}.split .old{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+.divide{position:absolute;left:var(--cut);top:0;height:100%;width:2px;background:white;pointer-events:none;box-shadow:0 0 4px #0006}
+.divide:after{content:"↔";position:absolute;top:48%;left:-16px;background:#fff;color:#142128;text-align:center;line-height:32px;width:34px;height:34px;border-radius:50%;font-weight:bold;font-size:19px}
+.split span{position:absolute;top:13px;left:12px;background:#0b121add;color:#fff;font-size:13px;padding:4px 11px;border-radius:3px}
+.split span.after{left:auto;right:12px;color:var(--jade)}.split input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.split:focus-within{outline:2px solid var(--gold)}
+.ring{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:20px}
+.ring img{aspect-ratio:16/9;height:auto;border-radius:4px}.ring a{font-size:13px;display:grid;gap:5px;color:#c8d6dc}
+audio{width:100%;height:42px;margin-top:15px}footer{font-size:13px;border-top:1px solid var(--line);padding:20px 0 30px;margin-top:36px}
+.links{display:flex;flex-wrap:wrap;gap:12px 22px}.links a{color:var(--jade);font-weight:normal}
+@media(min-width:1051px){.rail{position:absolute;inset:0}.stage{align-items:stretch}.tray{position:relative}}
+@media(max-width:1050px){.stage{grid-template-columns:1fr}.rail{grid-template-columns:repeat(4,1fr);grid-template-rows:auto auto}.pick{gap:7px}.pick img{width:32%}.caption{flex-wrap:wrap}.duo{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.ring{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.headline,.row,header,footer{flex-wrap:wrap;gap:11px}header{padding:15px 0}nav{gap:16px;flex-wrap:wrap}nav a{font-size:13px}.headline{padding:17px 0}.rail{grid-template-columns:repeat(2,minmax(0,1fr))}.pick{padding:4px}.pick small{font-size:10px}.pick strong{font-size:13px}.facts div{padding:10px}.facts b{font-size:18px}.facts span{font-size:11px}.pill{padding:6px 10px;font-size:13px}.controls{gap:6px}.sub{font-size:12px}h2{font-size:21px}.ring{gap:9px}.stage{gap:10px}section+section{margin-top:28px}}
+</style>
+<header id="top">
+<a href="#top" class="brand">拆迁模拟器　<span>2.0</span></a>
+<nav><a href="#live">实机玩法</a><a href="#compare">版本与材质对照</a><a href="#ring">三地环视</a><a href="#sound">音效试听</a><a href="final_results.json">终验数据 ↗</a></nav>
+</header>
+<main>
+<section id="live">
+<div class="row headline"><div><span id="num" class="kicker">01 / 07　·　BM</span><h1 id="title">大英博物馆 · 拳击展柜</h1></div>
+<div class="sub">1920 × 1080　/　DX12 · SM6 · Lumen · VSM · TSR</div></div>
+<div class="stage">
+<figure><a id="raw" class="frame" href="01_BM_Live_Punch_1080p.png" target="_blank" title="在新标签页查看原图"><img id="screen" src="01_BM_Live_Punch_1080p.png" alt="工装手套击碎罗塞塔石碑展柜"></a></figure>
+<div class="tray"><div class="rail" id="rail" aria-label="切换实机截图"></div></div>
+</div>
+<div class="row caption">
+<div aria-live="polite"><p id="description"></p><a id="extra" target="_blank" hidden></a></div>
+<div class="controls"><button class="pill" id="prev" aria-label="上一张">←</button><button class="pill" id="next" aria-label="下一张">→</button>
+<a class="pill" id="original" href="01_BM_Live_Punch_1080p.png" target="_blank">打开原图 ↗</a><a class="pill primary" href="BeforeAfter_Compare.png" target="_blank">两版对比 ↗</a></div>
+</div>
+<div class="facts">
+<div><b>1,052</b><span>逐件核账　·　$1,938,140</span></div>
+<div><b>@@range@@ FPS</b><span>三地出生点各 240 帧　·　4070 SUPER</span></div>
+<div><b>@@wave@@ FPS</b><span>56 件坍塌　·　连续 @@count@@ 帧</span></div>
+<div><b>14 / 14</b><span>自动化通过　·　VSM 队列警告 0 条</span></div>
+</div>
+</section>
+<section id="compare" class="duo">
+<article><span class="kicker">01　/　VERSION</span><h2>从 1.0 到 2.0</h2>
+<p>左列为原版 D3D11 900p，右列为本轮 DX12 Lumen 1080p。左列等比放大，两次实机的视角和命中时刻略有差异。</p>
+<a class="board" href="BeforeAfter_Compare.png" target="_blank"><img loading="lazy" src="BeforeAfter_Compare.png" alt="大英博物馆、白宫、太和殿两列三行版本对照"></a>
+<div class="row"><span class="sub">3960 × 3776　·　PNG</span><a href="BeforeAfter_Compare.png" target="_blank">放大查看对比图 ↗</a></div></article>
+<article><span class="kicker">02　/　EAST ROOM</span><h2>白宫东厅 · 同机位对照</h2>
+<p>左右拖动分界线，留意天花板的高光和墙面。粉刷层平均粗糙度约 0.70，钢琴、地板、大理石与水晶沿用原材质。</p>
+<div class="split" style="--cut:50%"><img src="EastRoom_Reference.png" alt="精修后"><img class="old" src="Reference/EastRoom_B.png" alt="精修前">
+<span>Phase B</span><span class="after">Phase C</span><div class="divide"></div>
+<input type="range" id="scrub" aria-label="调整精修前后画面对比分界线" min="0" max="100" value="50"></div>
+<div class="row"><a href="Reference/EastRoom_B.png" target="_blank">精修前原图 ↗</a><a href="EastRoom_Reference.png" target="_blank">精修后原图 ↗</a></div>
+<h3>再看一次命中前后</h3>
+<p>蓄力条超过一半时，铁锤还在手中。击碎半身像后，金色命中标记和结算飘字同时出现。</p>
+<div class="links"><a href="EastRoom_Charge.png" target="_blank">蓄力瞬间</a><a href="03_WH_Live_EastRoom_1080p.png" target="_blank">击碎半身像</a><a href="FC_WaveComplete.png" target="_blank">太和殿坍塌后续</a></div>
+</article>
+</section>
+<section id="ring"><span class="kicker">03　/　360°</span><h2>三地环视</h2>
+<p class="note">每处从同一位置看向四方，水平视野 100°，相邻画面重叠 10°。太和殿这组启用了高层作业位，可对照第 05 张地面首视角查看升降架的收放。</p>
+<div id="views" class="ring"></div></section>
+<section id="sound"><span class="kicker">04　/　AUDIO</span><h2>主混音试听</h2>
+<p class="note">独立进程录制的 48 kHz 双声道。保留原始电平和动作前的环境声，两段均为零削波。建议先调低播放音量。</p>
+<div class="duo">
+<div><h3>大英博物馆 · 玻璃碎裂</h3><p>峰值 @@bmpeak@@</p><audio controls preload="metadata" src="Audio/BM_mix.wav"></audio></div>
+<div><h3>太和殿 · 连锁坍塌</h3><p>峰值 @@fcpeak@@</p><audio controls preload="metadata" src="Audio/FC_mix.wav"></audio></div>
+</div></section>
+</main>
+<footer><span>UE 5.9　/　Windows　·　键盘 ← → 或 1–7 切换实机图</span>
+<div class="links"><a href="final_results.json">终验 JSON</a><a href="ledger.csv">逐件账本</a><a href="Automation/index.json">自动化明细</a><a href="#top">回到顶部 ↑</a></div></footer>
+<script>
+const files=@@files@@;
+const photos=[
+['BM','大英博物馆','拳击展柜','第三拳击碎罗塞塔石碑的玻璃展柜。准星处是金色 X，玻璃碎片、烟尘和结算飘字同帧出现。','Glass_Reference.png','查看完整展柜'],
+['BM','大英博物馆','柱廊与山花','挖掘机智能瞄准南立面柱脚。支撑失效后，柱廊上方的山花随之解体。','Bloomsbury.png','查看伦敦街景'],
+['WH','白宫东厅','铁锤蓄力重击','从东厅地面举锤击碎大理石半身像。抬头可见哑光粉刷层，钢琴烤漆与木地板仍保留反射。','EastRoom_Charge.png','查看蓄力条'],
+['WH','白宫南立面','门廊破拆','沿南草坪瞄准第二处支撑，门廊和阳台相继坠落。公园林带在建筑外侧连续延伸。','Fountain.png','查看喷泉和草坪'],
+['FC','故宫太和殿','地面首视角','从白宫带着铁锤抵达太和殿。角色仍在出生点，仅转动视角避开匾额。升降架已收起，台阶与丹陛完整可见。','Zhonghe.png','查看宫群'],
+['FC','故宫太和殿','56 件连锁坍塌','破拆承重构件触发 56 件交错坍塌。左侧 HUD 的 $99,740 已计入合约收益。','FC_WaveComplete.png','查看坍塌后续'],
+['FC','作业中心','视角、音量与画质','按 B 打开作业中心。画面中灵敏度和三路音量为持久化测试值，新生涯默认 1.00、100%、100%、85%。']
+];
+const el=id=>document.getElementById(id);
+let current=0;
+function choose(n){
+  current=(n+files.length)%files.length;
+  const d=photos[current],f=files[current];
+  el('num').textContent='0'+(current+1)+' / 07　·　'+d[0];
+  el('title').textContent=d[1]+' · '+d[2];
+  el('screen').src=f;el('screen').alt=el('title').textContent;
+  el('raw').href=el('original').href=f;el('description').textContent=d[3];
+  el('extra').hidden=!d[4];if(d[4]){el('extra').href=d[4];el('extra').textContent=d[5]+' ↗'}
+  [...el('rail').children].forEach((b,i)=>b.setAttribute('aria-current',String(i===current)))
+}
+photos.forEach((d,i)=>{
+ const b=document.createElement('button');b.className='pick';b.onclick=()=>choose(i);
+ b.innerHTML='<img alt="" src="'+files[i]+'"><span><small>0'+(i+1)+'　'+d[1]+'</small><strong>'+d[2]+'</strong></span>';
+ el('rail').appendChild(b)
+});
+el('prev').onclick=()=>choose(current-1);el('next').onclick=()=>choose(current+1);
+document.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.metaKey||e.altKey||e.target.matches('input,audio'))return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();choose(current+(e.key==='ArrowLeft'?-1:1))}
+ if(/^[1-7]$/.test(e.key))choose(Number(e.key)-1)
+});
+el('scrub').oninput=e=>e.target.parentNode.style.setProperty('--cut',e.target.value+'%');
+for(const [key,place] of [['BM','大英博物馆'],['WH','白宫'],['FC','故宫太和殿']]){
+ for(const [axis,name] of [['N','正面'],['E','右侧'],['S','后方'],['W','左侧']]){
+ const f='Ring'+key+'_'+axis+'.png',label=place+'　/　'+name;
+ const a=document.createElement('a');a.href=f;a.target='_blank';
+ a.innerHTML='<img loading="lazy" alt="'+label+'" src="'+f+'">'+label;el('views').appendChild(a)
+ }}
+choose(0);
+</script>
+</html>

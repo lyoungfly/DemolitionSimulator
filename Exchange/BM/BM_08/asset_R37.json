@@ -1,0 +1,48 @@
+{
+  "source": "BM/BM_08/SM_BM_08_R37.glb",
+  "sha256": "4c52bdc95b435de346de5f1dfe7e75b089936a378f48726c607e7596d73542ab",
+  "triangles": 552,
+  "slots": [
+    "GL"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -1.560372078412147,
+      -37.92191578848918,
+      0.0
+    ],
+    [
+      1.5603720784121506,
+      37.92191578848918,
+      1.2107251405873534
+    ]
+  ],
+  "size_wdh_m": [
+    3.1207441568242977,
+    75.84383157697836,
+    1.2107251405873534
+  ],
+  "type_id": "BM_08",
+  "variant": "R37",
+  "pivot": "base_center",
+  "zone_weight_bp": [
+    2663,
+    2377,
+    2323,
+    2637
+  ],
+  "parts_manifest": "BM/BM_08/parts_R37.json",
+  "parts_sha256": "0c136e63f8b3456d23e1f2b544f5de3bc68581723db07c9f3470fc94ce28337d",
+  "topology_sha256": "28c6ac03edcfb47149f90db803055cfef80d18cc37d9b23b385749d1d7dc2132",
+  "offset_m": [
+    32.132710459902775,
+    5.601521590866426,
+    17.22222222222222
+  ],
+  "zone_index": 37,
+  "panel_count": 69,
+  "thickness_m": 0.03876
+}

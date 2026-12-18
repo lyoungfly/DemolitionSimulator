@@ -1,0 +1,40 @@
+{
+  "source": "BM/BM_04/SM_BM_04_A.glb",
+  "sha256": "b295a26a900763f4d309daff7ac12534abd4a10c993341024f976820cc42a997",
+  "triangles": 9564,
+  "slots": [
+    "LS"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -2.0,
+      -1.2,
+      0.0
+    ],
+    [
+      2.0,
+      1.2,
+      3.0
+    ]
+  ],
+  "size_wdh_m": [
+    4.0,
+    2.4,
+    3.0
+  ],
+  "type_id": "BM_04",
+  "variant": "A",
+  "pivot": "base_center",
+  "zone_weight_bp": [
+    2487,
+    2531,
+    2464,
+    2518
+  ],
+  "parts_manifest": "BM/BM_04/parts.json",
+  "parts_sha256": "0addc838f0ffced187ca6672a3265cebbe3a481538ce6913adaf46b30d93f550",
+  "topology_sha256": "972b4a91437437df5b826827401a49002f9bb48ca9165bcfcf441d4b6728b401"
+}

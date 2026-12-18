@@ -1,0 +1,45 @@
+{
+  "source": "WH/WH_13/SM_WH_13_A.glb",
+  "sha256": "044e45c081a132ba1601afa5853dbc002bfe95e30102b88a7e06ac2892d26e18",
+  "triangles": 81184,
+  "slots": [
+    "BR",
+    "GOLD",
+    "CR",
+    "GLOW"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -1.025,
+      -1.025,
+      -2.55
+    ],
+    [
+      1.025,
+      1.025,
+      4.440892098500626e-16
+    ]
+  ],
+  "size_wdh_m": [
+    2.05,
+    2.05,
+    2.5500000000000003
+  ],
+  "type_id": "WH_13",
+  "variant": "A",
+  "pivot": "suspension",
+  "zone_weight_bp": [
+    960,
+    1665,
+    4016,
+    2238,
+    587,
+    534
+  ],
+  "parts_manifest": "WH/WH_13/parts.json",
+  "parts_sha256": "bc3e69395887238af29e11e1e54b6f83d19ade608b2d8621d552a3efffdac708",
+  "topology_sha256": "9747024602cbda07f92f3953ab7920c6b8971015afc734390cee90f568c2f543"
+}

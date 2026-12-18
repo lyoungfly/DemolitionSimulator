@@ -1,0 +1,43 @@
+{
+  "source": "WH/WH_21/SM_WH_21_A.glb",
+  "sha256": "264d3c7b2d2efa437d048a91ca5606968e812471c23cd26dc4f1347b2eb9b6fd",
+  "triangles": 1152,
+  "slots": [
+    "PA",
+    "WS",
+    "BR",
+    "OAK"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -0.75,
+      -0.124,
+      0.0
+    ],
+    [
+      0.75,
+      0.0,
+      3.6
+    ]
+  ],
+  "size_wdh_m": [
+    1.5,
+    0.124,
+    3.6
+  ],
+  "type_id": "WH_21",
+  "variant": "A",
+  "pivot": "back_lower",
+  "zone_weight_bp": [
+    2576,
+    2413,
+    2453,
+    2558
+  ],
+  "parts_manifest": "WH/WH_21/parts.json",
+  "parts_sha256": "257baddc01bea8dac0ec46221c1a4de656f9ffec193d1bd1841c49a346bc06dc",
+  "topology_sha256": "9c8aefc636a1b21b728539773d6241b9e55d15ded38fd663637a0c909f458134"
+}

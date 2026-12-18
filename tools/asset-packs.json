@@ -1,0 +1,282 @@
+[
+  {
+    "name": "Content-01.zip",
+    "group": "Content",
+    "bytes": 172234139,
+    "sha256": "95c2926bf36b9bef1a90b78e023bd520b04fdcf3b99b73c67dead3cc1214c3ac",
+    "files": 777
+  },
+  {
+    "name": "Content-02.zip",
+    "group": "Content",
+    "bytes": 162279710,
+    "sha256": "2e45f81d612b568256782babdedaa47a7638781b31c6338bd4a5d14bed5662ce",
+    "files": 391
+  },
+  {
+    "name": "Content-03.zip",
+    "group": "Content",
+    "bytes": 176047503,
+    "sha256": "003023e2b983f93a45c0f0c921588769c49e6418c7cb81c201c15357ae6c1f84",
+    "files": 167
+  },
+  {
+    "name": "Content-04.zip",
+    "group": "Content",
+    "bytes": 181270495,
+    "sha256": "a187dc7c3e6c8b5d5d4f2af45648b66fdf8def722c21a157f1900afb4b5cc4c3",
+    "files": 42
+  },
+  {
+    "name": "Content-05.zip",
+    "group": "Content",
+    "bytes": 165402219,
+    "sha256": "918808c6cbdc00ee71ec3dba6a33d05675f7a0a1e72a043787e037673e159142",
+    "files": 25
+  },
+  {
+    "name": "Content-06.zip",
+    "group": "Content",
+    "bytes": 169905507,
+    "sha256": "c985f34231a3dd2e4e4867383295763a4ab5c2156a8b77b50a8c875894710ba9",
+    "files": 10
+  },
+  {
+    "name": "Content-07.zip",
+    "group": "Content",
+    "bytes": 175773683,
+    "sha256": "5dfc85708f729b5817cdb68deb8802d338c59b0447d92379635b88c13e1eed23",
+    "files": 18
+  },
+  {
+    "name": "Content-08.zip",
+    "group": "Content",
+    "bytes": 157663977,
+    "sha256": "35662721973518f87ec9e4b1e5d8aa0d354af11f4bbfe3de53d8e43cb875b390",
+    "files": 12
+  },
+  {
+    "name": "Content-09.zip",
+    "group": "Content",
+    "bytes": 170044710,
+    "sha256": "8d295f2f5c3e8c8719ff216955fa33d19386fced816bc50f212974475328184d",
+    "files": 12
+  },
+  {
+    "name": "Content-10.zip",
+    "group": "Content",
+    "bytes": 161394668,
+    "sha256": "a8d432f2c66881a40a6fc9d9849ed7620f8a9aafc4cb61973ad74a98371a222d",
+    "files": 7
+  },
+  {
+    "name": "Content-11.zip",
+    "group": "Content",
+    "bytes": 159399274,
+    "sha256": "23e7eb56acba5da7f5d02093aa55d2069364d157d77ac0d1eff62488434e6567",
+    "files": 11
+  },
+  {
+    "name": "Content-12.zip",
+    "group": "Content",
+    "bytes": 182487928,
+    "sha256": "fcd436930effa8e8d2d7f34fc9365a59ee78a1890f5fe732f2161ea46d52c116",
+    "files": 11
+  },
+  {
+    "name": "Content-13.zip",
+    "group": "Content",
+    "bytes": 178335768,
+    "sha256": "565942468258f4cd8335ade74d43baf1c6474c6cec9e4664a88f40fafbdbf220",
+    "files": 32
+  },
+  {
+    "name": "Content-14.zip",
+    "group": "Content",
+    "bytes": 161776364,
+    "sha256": "ec93099bfc4f0856f11563aea48a81fd5efeb98f1d91bd53b0fc4543ce7a8c61",
+    "files": 258
+  },
+  {
+    "name": "Content-15.zip",
+    "group": "Content",
+    "bytes": 170341468,
+    "sha256": "0885f61868017c8490a224708788986c574ce6b15c76d1bb319d3ebb83d68f01",
+    "files": 76
+  },
+  {
+    "name": "Content-16.zip",
+    "group": "Content",
+    "bytes": 176463770,
+    "sha256": "69823c4c4e0997e84817969cfbc698571b9c3b25bee16126b5804f707007f19e",
+    "files": 63
+  },
+  {
+    "name": "Content-17.zip",
+    "group": "Content",
+    "bytes": 175344568,
+    "sha256": "88ca337dae3e240a2ace1cccbdebdaddc9fdf6bb7f9c1274d197bbb3819d377e",
+    "files": 54
+  },
+  {
+    "name": "Content-18.zip",
+    "group": "Content",
+    "bytes": 178083065,
+    "sha256": "ba8869717e8282fab2b139cd9a06d5e9f6fbd36cb2e8225900ba6ec135a6c8da",
+    "files": 64
+  },
+  {
+    "name": "Content-19.zip",
+    "group": "Content",
+    "bytes": 10914248,
+    "sha256": "b4ca0fceda6b968047a643163a3df805f6b213216eb58a254d7b7157a74cf8c3",
+    "files": 2
+  },
+  {
+    "name": "Exchange-01.zip",
+    "group": "Exchange",
+    "bytes": 55168954,
+    "sha256": "ed023cbc126a0ac873f81ac6d21f5c4f23ddc7ed351e7ce3f3c72f96884b97d8",
+    "files": 697
+  },
+  {
+    "name": "Exchange-02.zip",
+    "group": "Exchange",
+    "bytes": 52248597,
+    "sha256": "1383770568d44ac1d1258f2e176f502ad4f329d3ebf2e0406add2680dbb02241",
+    "files": 34
+  },
+  {
+    "name": "Exchange-03.zip",
+    "group": "Exchange",
+    "bytes": 72181538,
+    "sha256": "d3bdea211e3fdd915ec1913247d8b487da21794d78bfec40487b5d10cbc413dc",
+    "files": 95
+  },
+  {
+    "name": "Exchange-04.zip",
+    "group": "Exchange",
+    "bytes": 150053310,
+    "sha256": "4ea488fde2aa6db4cc057b739f5dc1e20c8d43eaa3483863a41084920ca3372b",
+    "files": 53
+  },
+  {
+    "name": "Exchange-05.zip",
+    "group": "Exchange",
+    "bytes": 46614600,
+    "sha256": "3d5501a4976b7334af06103f96b85a4014e5ee685bbfc2068076f3587a79343a",
+    "files": 121
+  },
+  {
+    "name": "Exchange-06.zip",
+    "group": "Exchange",
+    "bytes": 48127887,
+    "sha256": "5483bd5278a71aeed748490c4f6a26f2d28c72e4553d03077304070ba17363fc",
+    "files": 61
+  },
+  {
+    "name": "Exchange-07.zip",
+    "group": "Exchange",
+    "bytes": 49673787,
+    "sha256": "cccc7e00069c7d1f759220d086c144fc08e36cbbc3a8874ab4baa9911f0a3668",
+    "files": 47
+  },
+  {
+    "name": "Exchange-08.zip",
+    "group": "Exchange",
+    "bytes": 50158487,
+    "sha256": "c97a622b6a65e6676e384c42f951a9f861b5b35394e287be3712273e0e688cc7",
+    "files": 76
+  },
+  {
+    "name": "Exchange-09.zip",
+    "group": "Exchange",
+    "bytes": 111264808,
+    "sha256": "4db6a4ee4d35f5be11fdf3cfc370242b97a3649c5861773f5bb29100dc3888ac",
+    "files": 67
+  },
+  {
+    "name": "Exchange-10.zip",
+    "group": "Exchange",
+    "bytes": 179633974,
+    "sha256": "97e3862d29a03bf50436ff26e20b29ec2979308fc2bf32c1a958816901b1e34b",
+    "files": 34
+  },
+  {
+    "name": "Exchange-11.zip",
+    "group": "Exchange",
+    "bytes": 165254104,
+    "sha256": "f73d5fe0ab0e83c0de85f3d8422c4ca1c4ae568e47f7e59f3c36a75b83f588a2",
+    "files": 27
+  },
+  {
+    "name": "Exchange-12.zip",
+    "group": "Exchange",
+    "bytes": 173381400,
+    "sha256": "4c99f8e74a83d14257281ecc1ca0ec08b5bc6cf9a788dd88158db5d5798ba7f2",
+    "files": 15
+  },
+  {
+    "name": "Exchange-13.zip",
+    "group": "Exchange",
+    "bytes": 176970253,
+    "sha256": "09be9e53dd21a312b40d2c1c87cdac8a95a9a9fe15f94c9c42728104ce3a83c3",
+    "files": 19
+  },
+  {
+    "name": "Exchange-14.zip",
+    "group": "Exchange",
+    "bytes": 179300623,
+    "sha256": "75fe2eebabbd70862d5d160357ede6a081da62bdc0ab2d377a8bcd28269f958a",
+    "files": 15
+  },
+  {
+    "name": "Exchange-15.zip",
+    "group": "Exchange",
+    "bytes": 170093691,
+    "sha256": "f2b7eca1ea2bdcd38c0353a58ebe9c660413b97de54877eb93b445063a38d29d",
+    "files": 12
+  },
+  {
+    "name": "Exchange-16.zip",
+    "group": "Exchange",
+    "bytes": 182955172,
+    "sha256": "6959f78056d35aec886c416c0c794298b1caabd1523b26a6048d2b0a07c57f1e",
+    "files": 8
+  },
+  {
+    "name": "Exchange-17.zip",
+    "group": "Exchange",
+    "bytes": 179706759,
+    "sha256": "39829f47f514e779b9c389d036589431a424259186afc7f68bdd6203a4128f3d",
+    "files": 15
+  },
+  {
+    "name": "Exchange-18.zip",
+    "group": "Exchange",
+    "bytes": 182932007,
+    "sha256": "8f0c6ae209b7ff98d7181f76533649ff07d58287e5e4a8f934215e93ac728225",
+    "files": 19
+  },
+  {
+    "name": "Exchange-19.zip",
+    "group": "Exchange",
+    "bytes": 182357169,
+    "sha256": "5da23a909915ee576798575f1ce8214d0804cabdfe7f2a804e07553b6b86a165",
+    "files": 25
+  },
+  {
+    "name": "Exchange-20.zip",
+    "group": "Exchange",
+    "bytes": 94860662,
+    "sha256": "d80247ec8504dd511981f66598f384f474d2d5247f6dd9205837c1526b1c48cd",
+    "files": 58
+  },
+  {
+    "name": "Exchange-21.zip",
+    "group": "Exchange",
+    "bytes": 44176344,
+    "sha256": "2c3a915b49addddad51dbceecc27053919a8317e2f9768d8d0734b2981b2eed8",
+    "files": 188
+  }
+]

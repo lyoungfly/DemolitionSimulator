@@ -1,0 +1,49 @@
+{
+  "source": "FC/FC_22/SM_FC_22_A.glb",
+  "sha256": "09c3cdc72d4a7b148008c1865eb1ca782e8a1ab11ad2378c9cc4fecb4c2b693c",
+  "triangles": 136010,
+  "slots": [
+    "RED",
+    "DRAGON",
+    "GOLD",
+    "LAC",
+    "BR",
+    "INK"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -2.8,
+      -0.275,
+      0.0
+    ],
+    [
+      2.8,
+      0.275,
+      3.55
+    ]
+  ],
+  "size_wdh_m": [
+    5.6,
+    0.55,
+    3.55
+  ],
+  "type_id": "FC_22",
+  "variant": "A",
+  "pivot": "base_center",
+  "zone_weight_bp": [
+    1271,
+    1324,
+    1714,
+    1356,
+    1759,
+    1363,
+    1213
+  ],
+  "parts_manifest": "FC/FC_22/parts.json",
+  "parts_sha256": "2c44c642e7b1373fe757e4a45f08392545a0d9d6db94afb64e4558afeaa476d9",
+  "topology_sha256": "b0b3bdfb6be79b65f46a32ea6c284b94280a4f6963b7cba9e6f54e92ff15e578",
+  "leaves": 7
+}

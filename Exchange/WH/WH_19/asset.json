@@ -1,0 +1,43 @@
+{
+  "source": "WH/WH_19/SM_WH_19_A.glb",
+  "sha256": "7e10a5868bad81348b876c6c3fbb4b92da6315faf271c2ba9d550d4437753c98",
+  "triangles": 4692,
+  "slots": [
+    "OAK",
+    "BR",
+    "FAB",
+    "BROCADE"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -0.3455,
+      -0.313,
+      0.0
+    ],
+    [
+      0.3455,
+      0.3408483905269748,
+      0.9305
+    ]
+  ],
+  "size_wdh_m": [
+    0.691,
+    0.6538483905269747,
+    0.9305
+  ],
+  "type_id": "WH_19",
+  "variant": "A",
+  "pivot": "base_center",
+  "zone_weight_bp": [
+    207,
+    3558,
+    4705,
+    1530
+  ],
+  "parts_manifest": "WH/WH_19/parts.json",
+  "parts_sha256": "59afd7208006394a58188b82f7f9886e1f30062153c219772fc49f16d9ad4bbe",
+  "topology_sha256": "1ece29e358c06dbababa639f1b6a3bb4551cde792116d89e17ef0a01c5792338"
+}

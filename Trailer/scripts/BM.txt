@@ -1,0 +1,24 @@
+# Native 30 Hz, no UI on fly/orbit. Coordinates in Unreal centimetres.
+fly museum 105 -6510 -810 212 -5200 130 655 110 115 775 100 135 1215 79 75
+fly court 90 12875 2000 263 13710 1150 493 16500 -164 930 15980 -185 1705 97 94
+hand glass BM.Exhibit.BM_12.0001 1 102 166 3 17 54
+hand case BM.Exhibit.BM_16.0001 1 55 157 6 20
+hand pottery BM.Exhibit.BM_16.0009 1 60 122 4 18
+shop
+earn BM.Court.BM_08.0001 2
+earn BM.Court.BM_08.0002 2
+earn BM.Court.BM_08.0003 2
+earn BM.Court.BM_08.0004 2
+earn BM.Court.BM_08.0005 2
+earn BM.Court.BM_08.0006 2
+earn BM.Court.BM_08.0007 2
+buy 3
+store iron
+hand rosetta BM.Exhibit.BM_13.0001 3 194 225 -3 54 82 110 -139
+hand relief BM.Exhibit.BM_15.0004 3 108 228 2 30 -58
+earn BM.Exhibit.BM_14.0001 3
+buy 4
+store diesel
+seat
+orbit beast 110 158 76 986
+bucket portico BM.South.BM_01.0004 168 30 -34 8

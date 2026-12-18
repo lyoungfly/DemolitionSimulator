@@ -1,0 +1,45 @@
+{
+  "source": "FC/FC_24/SM_FC_24_A.glb",
+  "sha256": "905da1bd73804ed1eb6e1735706e6c2710d8d152042c38575f472245588756f2",
+  "triangles": 2108,
+  "slots": [
+    "HM",
+    "BR",
+    "VERDIGRIS"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -0.6,
+      -0.6,
+      0.0
+    ],
+    [
+      0.6,
+      0.6,
+      1.6
+    ]
+  ],
+  "size_wdh_m": [
+    1.2,
+    1.2,
+    1.6
+  ],
+  "type_id": "FC_24",
+  "variant": "A",
+  "pivot": "base_center",
+  "zone_weight_bp": [
+    3977,
+    1270,
+    1459,
+    1255,
+    1286,
+    753
+  ],
+  "parts_manifest": "FC/FC_24/parts.json",
+  "parts_sha256": "633100ec35ca51058a6f50b6b6b8e6aff934fea532d8a817d0ad2eb3b96424ed",
+  "topology_sha256": "08a05507b36e928969fd36df07657942a7712deac2ad644c3708f10d758858b7",
+  "object_name": "日晷"
+}

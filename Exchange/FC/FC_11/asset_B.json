@@ -1,0 +1,47 @@
+{
+  "source": "FC/FC_11/SM_FC_11_B.glb",
+  "sha256": "61c568301c2a44c4f3890ec85ad1f827f00e9b13e2c9589585e1d7d63b23762f",
+  "triangles": 5592,
+  "slots": [
+    "HEXI",
+    "JADE",
+    "GOLD",
+    "RED",
+    "BLUE",
+    "POLY"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -2.775,
+      -1.067904,
+      0.0
+    ],
+    [
+      2.775,
+      0.2776939903333783,
+      1.9852500000000002
+    ]
+  ],
+  "size_wdh_m": [
+    5.55,
+    1.3455979903333783,
+    1.9852500000000002
+  ],
+  "type_id": "FC_11",
+  "variant": "B",
+  "pivot": "base_center",
+  "zone_weight_bp": [
+    1571,
+    2177,
+    2567,
+    1911,
+    1774
+  ],
+  "parts_manifest": "FC/FC_11/parts_B.json",
+  "parts_sha256": "b298244daf87333b1951b6ff2575672b242af224527c161b35f36d3c26c20424",
+  "topology_sha256": "8a9183bae8ff6535d1fefa8fff4ebd3aa8446ac60561ab98f85fdfcf6e53129a",
+  "span_m": 5.55
+}

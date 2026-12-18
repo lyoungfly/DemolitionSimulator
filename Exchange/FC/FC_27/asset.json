@@ -1,0 +1,45 @@
+{
+  "source": "FC/FC_27/SM_FC_27_A.glb",
+  "sha256": "5cef101503d90425a6535dbae19883fbc6d88afb2a07194edc59c1f4987bd1a3",
+  "triangles": 13360,
+  "slots": [
+    "RED",
+    "PLAQUE",
+    "GOLD"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -0.9895399836260564,
+      -0.21600000000000003,
+      7.757441504602919e-05
+    ],
+    [
+      0.9895399836260564,
+      -0.0015000000000000013,
+      2.3496079886673304
+    ]
+  ],
+  "size_wdh_m": [
+    1.9790799672521129,
+    0.21450000000000002,
+    2.3495304142522846
+  ],
+  "type_id": "FC_27",
+  "variant": "A",
+  "pivot": "back_lower",
+  "zone_weight_bp": [
+    2508,
+    2526,
+    2317,
+    2649
+  ],
+  "parts_manifest": "FC/FC_27/parts.json",
+  "parts_sha256": "e8440a5cdda9194c460c89cab56c2337dd5394cb6cb53d53358b6bdd073240e8",
+  "topology_sha256": "72e1271648810286318aa7a370bbb2b79efe8fb9ce9ffed67f8b830b48e6e94f",
+  "inscription": "太和殿",
+  "front": "-v",
+  "uv_direction": "+u"
+}

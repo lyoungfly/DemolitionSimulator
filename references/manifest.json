@@ -1,0 +1,388 @@
+{
+  "retrieved_local_date": "2026-12-18",
+  "root": "references/",
+  "source": "Wikimedia Commons",
+  "usage": "造型、构图与材质研究，来源文件未作本地编辑。外部链接省略跟踪参数。尺寸的资料依据和游戏估算见 docs/LANDMARK_SPECS.md。",
+  "files": [
+    {
+      "id": "BM01",
+      "title": "南立面斜视",
+      "path": "british_museum/BM01_south_portico.jpg",
+      "pixels": [
+        4032,
+        3024
+      ],
+      "bytes": 2230953,
+      "sha256": "6df604bd503fd936f663de4df3e83822363054acdb20ce09d9e70c6b709c4357",
+      "source_title": "British Museum Front Facade.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:British_Museum_Front_Facade.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/British_Museum_Front_Facade.jpg",
+      "variant": "Commons original JPEG",
+      "credit": "Death Star Central",
+      "license": "CC BY-SA 4.0",
+      "license_page": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "visual_notes": "卷涡柱头、凹槽、齿饰与前伸的两翼。用柱底直径 1.524 m 校核局部，避免用近大远小的柱距定跨度。"
+    },
+    {
+      "id": "BM02",
+      "title": "大中庭与圆形阅览室",
+      "path": "british_museum/BM02_great_court.jpg",
+      "pixels": [
+        3806,
+        3736
+      ],
+      "bytes": 4551568,
+      "sha256": "ed27084e56aff26a2671c8bb49feaabbf3f23ecb6a7909705153ebd53213425f",
+      "source_title": "British Museum Great Court, London, UK - Diliff.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:British_Museum_Great_Court%2C_London%2C_UK_-_Diliff.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/British_Museum_Great_Court%2C_London%2C_UK_-_Diliff.jpg",
+      "variant": "Commons original JPEG",
+      "credit": "DAVID ILIFF (Diliff)",
+      "license": "CC BY-SA 3.0",
+      "license_page": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "visual_notes": "直线投影拼接全景。看两支弧梯和玻璃网格的扭转，阅览室外径按工程资料 44 m，画面边缘勿量尺。"
+    },
+    {
+      "id": "BM03",
+      "title": "罗塞塔石碑展柜",
+      "path": "british_museum/BM03_rosetta_case.jpg",
+      "pixels": [
+        1280,
+        859
+      ],
+      "bytes": 236468,
+      "sha256": "2f914491082678adb12d376366b07709c73950736bd3f3bce1d7e3ee904af542",
+      "source_title": "Tourist watching Rosetta Stone at British Museum.JPG",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Tourist_watching_Rosetta_Stone_at_British_Museum.JPG",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Tourist_watching_Rosetta_Stone_at_British_Museum.JPG/1280px-Tourist_watching_Rosetta_Stone_at_British_Museum.JPG",
+      "variant": "Commons resized JPEG",
+      "credit": "ProtoplasmaKid",
+      "license": "CC BY-SA 4.0",
+      "license_page": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "visual_notes": "玻璃反光、薄立边、底部点光与石碑侧面。碑厚 0.284 m，展柜单独设碰撞。"
+    },
+    {
+      "id": "BM04",
+      "title": "拉美西斯二世胸像",
+      "path": "british_museum/BM04_ramesses_ii.jpg",
+      "pixels": [
+        500,
+        667
+      ],
+      "bytes": 63670,
+      "sha256": "45521262ba88c1ce858652e5d001a3c3135be0c7e7d4da3b2896a6c6a0d6e5a0",
+      "source_title": "Colossal bust of Ramesses II, the 'Younger Memnon'.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Colossal_bust_of_Ramesses_II%2C_the_%27Younger_Memnon%27.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Colossal_bust_of_Ramesses_II%2C_the_%27Younger_Memnon%27.jpg",
+      "variant": "Commons original JPEG",
+      "credit": "Jon Bodsworth",
+      "license": "作者声明公有领域",
+      "license_page": "https://commons.wikimedia.org/wiki/File:Colossal_bust_of_Ramesses_II%2C_the_%27Younger_Memnon%27.jpg",
+      "visual_notes": "EA19。肩宽 2.033 m、高 2.668 m。保留头巾、假须、浅色头部与深色肩胸的过渡。"
+    },
+    {
+      "id": "BM05",
+      "title": "帕特农西侧饰带局部",
+      "path": "british_museum/BM05_parthenon_frieze.jpg",
+      "pixels": [
+        621,
+        436
+      ],
+      "bytes": 197470,
+      "sha256": "6f3987ad0f85651021ee7d966344f544efc4b15d67cec3b7c79acc168b961742",
+      "source_title": "Elgin Marbles 4.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Elgin_Marbles_4.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Elgin_Marbles_4.jpg",
+      "variant": "Commons original JPEG",
+      "credit": "Urban",
+      "license": "CC BY-SA 2.5",
+      "license_page": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "visual_notes": "骑手、马腿的交叠和石材崩边。按约 1 m 高的展示带排布，照片为局部，不能据此截断整块。"
+    },
+    {
+      "id": "BM06",
+      "title": "入口八柱与山花",
+      "path": "british_museum/BM06_main_entrance.jpg",
+      "pixels": [
+        1280,
+        851
+      ],
+      "bytes": 290687,
+      "sha256": "cbd0caf7aff4a59969e3aa4b03a3eacfaa5ed26e3106864c86bde7cf49190e1e",
+      "source_title": "British Museum Facade.JPG",
+      "source_page": "https://commons.wikimedia.org/wiki/File:British_Museum_Facade.JPG",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/British_Museum_Facade.JPG/1280px-British_Museum_Facade.JPG",
+      "variant": "Commons resized JPEG",
+      "credit": "Ludi Ling",
+      "license": "CC BY-SA 3.0",
+      "license_page": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "visual_notes": "数前排八根柱和七个间隔。浮雕从中央高立像向两侧卧像过渡，12 级踏步为历史资料口径。"
+    },
+    {
+      "id": "BM07",
+      "title": "罗塞塔石碑正面",
+      "path": "british_museum/BM07_rosetta_inscription.jpg",
+      "pixels": [
+        1920,
+        2246
+      ],
+      "bytes": 1360626,
+      "sha256": "82a1e9a67e0f6346a33a2ce1d796b28efdf728136ea27927126968ace2b45d91",
+      "source_title": "Rosetta Stone.JPG",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Rosetta_Stone.JPG/1920px-Rosetta_Stone.JPG",
+      "variant": "Commons resized JPEG",
+      "credit": "© Hans Hillewaert",
+      "license": "CC BY-SA 4.0",
+      "license_page": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "visual_notes": "正视残缺轮廓和三种文字的密度变化。高 1.123 m、宽 0.757 m，左上缺角需进轮廓网格。"
+    },
+    {
+      "id": "FC01",
+      "title": "太和殿正面与三台",
+      "path": "forbidden_city/FC01_hall_and_terraces.jpg",
+      "pixels": [
+        1280,
+        853
+      ],
+      "bytes": 349442,
+      "sha256": "de7dfbcbb9e3b3c20884abf8f754523eb28b3a0b3813ad8046628510bbeed9b6",
+      "source_title": "Hall of Supreme Harmony (20241127120000).jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Hall_of_Supreme_Harmony_%2820241127120000%29.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Hall_of_Supreme_Harmony_%2820241127120000%29.jpg/1280px-Hall_of_Supreme_Harmony_%2820241127120000%29.jpg",
+      "variant": "Commons resized JPEG",
+      "credit": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "license_page": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "visual_notes": "面阔 11 间、上窄下宽的双檐和中轴御路。台高 8.13 m，至最高点 35.05 m。避免用前景游客估柱高。"
+    },
+    {
+      "id": "FC02",
+      "title": "宝座、围屏与藻井",
+      "path": "forbidden_city/FC02_throne.jpg",
+      "pixels": [
+        1024,
+        1868
+      ],
+      "bytes": 276325,
+      "sha256": "5ecf2ab1dee689f2d32c84e252b73e56e3710724ee3a0ef23263b6cbd3987f40",
+      "source_title": "J79512 Beijing cite Interdite TronePalaisHarmonieSupreme.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:J79512_Beijing_cite_Interdite_TronePalaisHarmonieSupreme.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/J79512_Beijing_cite_Interdite_TronePalaisHarmonieSupreme.jpg",
+      "variant": "Commons original JPEG",
+      "credit": "Emdx",
+      "license": "CC BY-SA 4.0",
+      "license_page": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "visual_notes": "龙柱、匾额、屏风、座基和上方盘龙藻井共轴。宝座通高 1.725 m，勿将红色踏阶并入座高。"
+    },
+    {
+      "id": "FC03",
+      "title": "垂脊上的走兽",
+      "path": "forbidden_city/FC03_roof_figures.jpg",
+      "pixels": [
+        900,
+        400
+      ],
+      "bytes": 65315,
+      "sha256": "7dae9221bdd4f27c619f05026dd155ae3f8f8f8ac1203fb5a489d79773e0c3f5",
+      "source_title": "HighStatusRoofDeco.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:HighStatusRoofDeco.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/HighStatusRoofDeco.jpg",
+      "variant": "Commons original JPEG",
+      "credit": "Leonard G.",
+      "license": "CC SA 1.0",
+      "license_page": "https://creativecommons.org/licenses/sa/1.0/",
+      "visual_notes": "由外侧骑凤仙人向内数十兽，末位行什。内侧较大垂兽另列，勿与正脊两端高 3.40 m 的大吻混淆。"
+    },
+    {
+      "id": "FC04",
+      "title": "斗栱彩画与匾额",
+      "path": "forbidden_city/FC04_dougong.jpg",
+      "pixels": [
+        1280,
+        960
+      ],
+      "bytes": 500496,
+      "sha256": "5cf8d679caf78db1c4249e86977dbe0265a6fbed3d5c08ca08fa1725d805fc04",
+      "source_title": "Sign of the Hall of Supreme Harmony.JPG",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Sign_of_the_Hall_of_Supreme_Harmony.JPG",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Sign_of_the_Hall_of_Supreme_Harmony.JPG/1280px-Sign_of_the_Hall_of_Supreme_Harmony.JPG",
+      "variant": "Commons resized JPEG",
+      "credit": "ImMrDrake",
+      "license": "作者声明公有领域",
+      "license_page": "https://commons.wikimedia.org/wiki/File:Sign_of_the_Hall_of_Supreme_Harmony.JPG",
+      "visual_notes": "蓝底金字、红框、青绿和玺彩画、层叠出挑和瓦当。逆光高亮区域不直接采作底色。"
+    },
+    {
+      "id": "FC05",
+      "title": "铜鹤与白石栏杆",
+      "path": "forbidden_city/FC05_bronze_crane.jpg",
+      "pixels": [
+        960,
+        1613
+      ],
+      "bytes": 416115,
+      "sha256": "8cb5ed24264fe985c5aaa998049f22cd6f20da8b2e130c90b3da3880d3d1ce6a",
+      "source_title": "Gfp-beijing-forbidden-palace-crane-statue.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gfp-beijing-forbidden-palace-crane-statue.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Gfp-beijing-forbidden-palace-crane-statue.jpg/960px-Gfp-beijing-forbidden-palace-crane-statue.jpg",
+      "variant": "Commons resized JPEG",
+      "credit": "Yinan Chen",
+      "license": "作者依早期 CC 公有领域声明发布",
+      "license_page": "https://commons.wikimedia.org/wiki/File:Gfp-beijing-forbidden-palace-crane-statue.jpg",
+      "visual_notes": "长喙、弯颈、层叠翼羽和支撑腿，按成对陈设建模，暂取高 1.85 m。摄影记录只标明故宫，作为同类器型参照。"
+    },
+    {
+      "id": "FC06",
+      "title": "铜龟与望柱",
+      "path": "forbidden_city/FC06_bronze_tortoise.jpg",
+      "pixels": [
+        1280,
+        1090
+      ],
+      "bytes": 368461,
+      "sha256": "60367560a60a3cbe0bdd866c0fc33548cfd6c70059e0669d84b2099ae0020a2d",
+      "source_title": "Turtle statue at Forbidden City.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Turtle_statue_at_Forbidden_City.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Turtle_statue_at_Forbidden_City.jpg/1280px-Turtle_statue_at_Forbidden_City.jpg",
+      "variant": "Commons resized JPEG",
+      "credit": "Daniel Case",
+      "license": "CC BY-SA 3.0",
+      "license_page": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "visual_notes": "月台铜龟背侧。多边甲片、卷尾、四爪和须弥形底座，暂取龟身长 1.55 m。"
+    },
+    {
+      "id": "WH01",
+      "title": "南门廊与阳台",
+      "path": "white_house/WH01_south_portico.jpg",
+      "pixels": [
+        1280,
+        853
+      ],
+      "bytes": 398731,
+      "sha256": "7fe3f9fe61b2ab77593e678ff6b4220b026cc2057dc3499e02cc69df939e2503",
+      "source_title": "WhiteHouseSouthFacadeHDR.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:WhiteHouseSouthFacadeHDR.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/WhiteHouseSouthFacadeHDR.jpg/1280px-WhiteHouseSouthFacadeHDR.jpg",
+      "variant": "Commons resized JPEG",
+      "credit": "HiraV",
+      "license": "CC BY 3.0",
+      "license_page": "https://creativecommons.org/licenses/by/3.0/",
+      "visual_notes": "六根爱奥尼柱绕出弧线，柱后可见内凹的阳台和黑色栏杆。门廊总宽约 18.59 m，喷泉遮住下层。"
+    },
+    {
+      "id": "WH02",
+      "title": "北门廊与女儿墙",
+      "path": "white_house/WH02_north_portico.jpg",
+      "pixels": [
+        1280,
+        841
+      ],
+      "bytes": 214112,
+      "sha256": "275496e5400d92e011df4f554108ee701773fa477068723d32f8e2524d992202",
+      "source_title": "White House from North.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:White_House_from_North.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/White_House_from_North.jpg/1280px-White_House_from_North.jpg",
+      "variant": "Commons resized JPEG",
+      "credit": "BenAveling",
+      "license": "CC BY-SA 3.0",
+      "license_page": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "visual_notes": "四根前柱、素面三角山花、扇形门楣窗、交替的弧形与三角窗冠。主楼长 51.21 m，照片两侧有树木遮幅。"
+    },
+    {
+      "id": "WH03",
+      "title": "椭圆办公室与坚毅桌",
+      "path": "white_house/WH03_oval_office.jpg",
+      "pixels": [
+        1280,
+        853
+      ],
+      "bytes": 270782,
+      "sha256": "5c78bc7516f5810d3df8f705ff65ce9656055bb8acc2b88c438580e68794e2a7",
+      "source_title": "View of Oval Office in 2017.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:View_of_Oval_Office_in_2017.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/View_of_Oval_Office_in_2017.jpg/1280px-View_of_Oval_Office_in_2017.jpg",
+      "variant": "Commons resized JPEG",
+      "credit": "White House",
+      "license": "美国联邦政府作品 · 美国公有领域",
+      "license_page": "https://commons.wikimedia.org/wiki/File:View_of_Oval_Office_in_2017.jpg",
+      "visual_notes": "2017 年陈设。三扇高窗、垂幔、对坐沙发和双柜脚书桌。桌面约 1.83 × 1.22 m。"
+    },
+    {
+      "id": "WH04",
+      "title": "东厅灯具与钢琴",
+      "path": "white_house/WH04_east_room.jpg",
+      "pixels": [
+        395,
+        354
+      ],
+      "bytes": 34351,
+      "sha256": "112bb25847cadfc2e4b10bf05f1135e992623c3d087ddb0011fe441f2d8b5fdc",
+      "source_title": "WHClintonEastroom.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:WHClintonEastroom.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/WHClintonEastroom.jpg",
+      "variant": "Commons original JPEG",
+      "credit": "The White House",
+      "license": "美国联邦政府作品 · 美国公有领域",
+      "license_page": "https://commons.wikimedia.org/wiki/File:WHClintonEastroom.jpg",
+      "visual_notes": "克林顿时期。枝形水晶灯、金色帘头和镶板，照片分辨率低，灯具比例对看 WH07。"
+    },
+    {
+      "id": "WH05",
+      "title": "横厅与门厅柱列",
+      "path": "white_house/WH05_cross_hall.jpg",
+      "pixels": [
+        388,
+        290
+      ],
+      "bytes": 117980,
+      "sha256": "2b1346858c2b243f3d32248671a16018b7115693baf80f48db44e40409d2b1f6",
+      "source_title": "White-house-floor1-cross-Hall.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:White-house-floor1-cross-Hall.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/White-house-floor1-cross-Hall.jpg",
+      "variant": "Commons original JPEG",
+      "credit": "The White House",
+      "license": "美国联邦政府作品 · 美国公有领域",
+      "license_page": "https://commons.wikimedia.org/wiki/File:White-house-floor1-cross-Hall.jpg",
+      "visual_notes": "长轴红毯、镜面石地和拱洞节奏。仅校验空间关系，柱高为关卡设定。"
+    },
+    {
+      "id": "WH06",
+      "title": "椭圆办公室壁炉",
+      "path": "white_house/WH06_oval_fireplace.jpg",
+      "pixels": [
+        1280,
+        1029
+      ],
+      "bytes": 183328,
+      "sha256": "3e347f168efd243fbbcb63b18063d4b2d8d472d1eb16dcc01f8cd3991b48e8e4",
+      "source_title": "Photograph of the fireplace in the Oval Office at the White House, with a portrait of Simon Bolivar hanging over the... - NARA - 199471.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Photograph_of_the_fireplace_in_the_Oval_Office_at_the_White_House%2C_with_a_portrait_of_Simon_Bolivar_hanging_over_the..._-_NARA_-_199471.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Photograph_of_the_fireplace_in_the_Oval_Office_at_the_White_House%2C_with_a_portrait_of_Simon_Bolivar_hanging_over_the..._-_NARA_-_199471.jpg/1280px-Photograph_of_the_fireplace_in_the_Oval_Office_at_the_White_House%2C_with_a_portrait_of_Simon_Bolivar_hanging_over_the..._-_NARA_-_199471.jpg",
+      "variant": "Commons resized JPEG",
+      "credit": "Abbie Rowe · NARA 199471",
+      "license": "美国联邦政府作品 · 美国公有领域",
+      "license_page": "https://commons.wikimedia.org/wiki/File:Photograph_of_the_fireplace_in_the_Oval_Office_at_the_White_House%2C_with_a_portrait_of_Simon_Bolivar_hanging_over_the..._-_NARA_-_199471.jpg",
+      "visual_notes": "1946 年档案照。壁炉架、浮雕边框、黑色炉口与曲面墙裙，估宽约 2.1 m。不能据此确定近年的挂画或配色。"
+    },
+    {
+      "id": "WH07",
+      "title": "东厅吊灯纵列",
+      "path": "white_house/WH07_east_room_detail.jpg",
+      "pixels": [
+        1280,
+        960
+      ],
+      "bytes": 291452,
+      "sha256": "902a53fe73e1f7b0e8e9af15d31eac71c24951ac782aacceb2389b4bb117b59e",
+      "source_title": "2016-12-03 19 52 58 East Room in the White House in Washington, D.C..jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:2016-12-03_19_52_58_East_Room_in_the_White_House_in_Washington%2C_D.C..jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/2016-12-03_19_52_58_East_Room_in_the_White_House_in_Washington%2C_D.C..jpg/1280px-2016-12-03_19_52_58_East_Room_in_the_White_House_in_Washington%2C_D.C..jpg",
+      "variant": "Commons resized JPEG",
+      "credit": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "license_page": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "visual_notes": "2016 年节庆照片。沿长轴排列三盏大灯，核对灯体与高窗关系，忽略临时树饰及展台。"
+    }
+  ]
+}

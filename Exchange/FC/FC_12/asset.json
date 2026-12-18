@@ -1,0 +1,45 @@
+{
+  "source": "FC/FC_12/SM_FC_12_A.glb",
+  "sha256": "8fe44c4e7bf634a15312158ca75e1d78ef65b058f25cea65efba47f4a2d9a672",
+  "triangles": 51468,
+  "slots": [
+    "RED",
+    "GOLD",
+    "INK",
+    "LAC",
+    "BR"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -1.275,
+      -0.08,
+      0.0
+    ],
+    [
+      1.275,
+      0.08,
+      4.65
+    ]
+  ],
+  "size_wdh_m": [
+    2.55,
+    0.16,
+    4.65
+  ],
+  "type_id": "FC_12",
+  "variant": "A",
+  "pivot": "base_center",
+  "zone_weight_bp": [
+    1924,
+    2215,
+    1762,
+    2072,
+    2027
+  ],
+  "parts_manifest": "FC/FC_12/parts.json",
+  "parts_sha256": "38f420969cac99d523cb83aca760b3bdc3bfc8e4597486627577f15097d2a584",
+  "topology_sha256": "fdb59f12f2ebd377140f6d2bbabc4181ab80327c53fbfbbfb349773398d18b31"
+}

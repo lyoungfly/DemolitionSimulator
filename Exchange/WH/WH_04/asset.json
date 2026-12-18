@@ -1,0 +1,49 @@
+{
+  "source": "WH/WH_04/SM_WH_04_A.glb",
+  "sha256": "855b9c1b7f124a2476cf88eced121cc6f6a801a18657d774c857bfc9e189ab3c",
+  "triangles": 23080,
+  "slots": [
+    "WS",
+    "MA",
+    "INK"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -4.520806941385706,
+      -3.8809593452622746,
+      -0.05584068033379437
+    ],
+    [
+      4.520806941385706,
+      3.880959345262274,
+      4.976880819499324
+    ]
+  ],
+  "size_wdh_m": [
+    9.041613882771411,
+    7.761918690524549,
+    5.0327214998331185
+  ],
+  "type_id": "WH_04",
+  "variant": "A",
+  "pivot": "base_center",
+  "zone_weight_bp": [
+    3162,
+    2809,
+    2730,
+    1286,
+    13
+  ],
+  "parts_manifest": "WH/WH_04/parts.json",
+  "parts_sha256": "e336fe11e5a78f2d60cfc929f566c7ef1d5e5919ee96dded9852e0cc88e61c06",
+  "topology_sha256": "1e611ec2f5aea728c2ec263d730ad3313c2ee2da88d600ce75a708b850b1f115",
+  "offset_m": [
+    6.026453496732053,
+    -7.384896648723489,
+    0.0
+  ],
+  "risers": 24
+}

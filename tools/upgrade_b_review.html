@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>拆迁模拟器 · Phase B 实机审片</title>
+<style>
+:root{color-scheme:dark;--bg:#101314;--ink:#f7f5ee;--soft:#a5adaf;--line:#353a3a;--gold:#ffbe53;--mono:"Cascadia Mono",Consolas,monospace}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);font:15px/1.68 "Microsoft YaHei UI",system-ui,sans-serif;margin:0}
+main,header{max-width:1728px;width:94vw;margin:auto}
+header,.spread,nav,.brand,.tools,.stats,.audioTop{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header,.spread,.audioTop{justify-content:space-between}
+header{padding:21px 0 19px;border-bottom:1px solid var(--line)}
+.brand{font-weight:700;letter-spacing:.07em}
+.logo{background:repeating-linear-gradient(-58deg,var(--gold) 0 6px,transparent 6px 10px);width:34px;height:20px}
+small,.eyebrow,.num,.index,.data{font:13px/1.5 var(--mono);color:var(--soft)}
+.eyebrow{color:var(--gold);letter-spacing:.09em}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(21px,2.2vw,35px);font-weight:650;letter-spacing:.015em}
+h2{font-size:23px}h3{font-size:16px;font-weight:550}
+a,button{color:inherit;font:inherit;cursor:pointer;text-decoration:none;background:none;border:0;padding:0}
+a:hover,button:hover,.active,.num{color:var(--gold)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+nav a{font-size:14px;color:var(--soft)}.intro{padding:20px 0 16px}
+.tools{gap:6px}.tools>*{border-radius:4px;padding:6px 12px;background:#222729;border:1px solid var(--line);font-size:14px}
+.tools .primary{color:#17150e;background:var(--gold);font-weight:600;border-color:var(--gold)}
+#stage{width:100%;height:min(65vh,52.87vw);background:#090b0c;overflow:auto;display:flex;align-items:center;justify-content:center;position:relative}
+#stage img{object-fit:contain;width:100%;height:100%;cursor:zoom-in}
+#stage.real{display:block}
+#stage.real img{display:block;width:auto;height:auto;max-width:none;cursor:zoom-out}
+#stage:fullscreen{height:100vh;width:100vw}
+#caption{color:#c0c8c8}.under{margin:12px 0 18px}
+#strip{display:grid;grid-template-columns:repeat(7,1fr);gap:12px}
+.card{min-width:0;text-align:left;display:block;color:#c3caca}
+.card img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;opacity:.85;background:#181b1c;border-radius:3px}
+.card:hover img,.card[aria-current=true] img{box-shadow:0 0 0 2px var(--gold);opacity:1}
+.card[aria-current=true]{color:var(--gold)}
+.card span{display:block;margin:7px 0 3px;font-size:14px}
+section{padding:34px 0;border-top:1px solid var(--line);margin-top:32px}
+section+section{margin-top:0}.deck{display:grid;gap:14px;margin-top:18px;grid-template-columns:repeat(6,1fr)}
+p,footer{color:var(--soft)}.rim{display:grid;grid-template-columns:115px repeat(4,1fr);gap:14px;align-items:center;margin-top:19px}
+.tableWrap{overflow:auto}table{border-collapse:collapse;font-variant-numeric:tabular-nums;width:100%;text-align:right;white-space:nowrap;margin:22px 0 15px}
+td,th{border-bottom:1px solid var(--line);padding:13px 12px}td{font:16px/1.4 var(--mono)}th{font-size:14px;color:var(--soft);font-weight:400}
+td:first-child,th:first-child{text-align:left;font-family:inherit;padding-left:0}
+td:nth-child(2){color:var(--gold)}.waveforms{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:22px}
+.track{padding:18px 20px 21px;background:#1c2021;border-radius:5px}
+audio{width:100%;height:37px;margin-top:14px}
+small a,.under a,section .spread>a,footer a{border-bottom:1px solid #818889}
+footer{border-top:1px solid var(--line);padding:25px 0 55px;font-size:14px}
+#previous[hidden]{display:none}#source{color:var(--gold)}
+@media(max-width:940px){main,header{width:94vw}.intro{padding:13px 0}.tools{gap:4px}.tools>*{padding:5px 9px;font-size:13px}.deck{grid-template-columns:repeat(3,1fr)}#strip{grid-template-columns:repeat(4,1fr)}.waveforms{grid-template-columns:1fr}.rim{grid-template-columns:1fr 1fr}.rim h3{grid-column:1/-1}.card span{font-size:12px}section{padding:23px 0}header small{display:none}.under{gap:4px}}
+</style></head>
+<body>
+<header><div class="brand"><span class="logo"></span>拆迁模拟器 <small>PHASE B &nbsp; / &nbsp; UE 5.9</small></div>
+<nav><a href="#gallery">主图</a><a href="#horizon">环视</a><a href="#close">细节</a><a href="#measure">性能</a><a href="#sound">主混音</a><a href="../../docs/UPGRADE_B_REPORT.md">验收报告 ↗</a></nav></header>
+<main>
+<div id="gallery" class="intro spread"><div><div class="eyebrow" id="code"></div><h1 id="title"></h1></div>
+<div class="tools"><button id="back" aria-label="上一张">←</button><button id="next" aria-label="下一张">→</button><button id="previous">查看旧版</button><button id="actual">原大 1:1</button><button id="full">全屏</button><a class="primary" id="raw" target="_blank" rel="noopener">打开原图 ↗</a></div></div>
+<div id="stage"><img id="hero" alt="南立面" src="01_BM_SouthPortico_1080p.png"></div>
+<div class="under spread"><span id="caption"></span><small id="source"></small></div>
+<div id="strip"></div>
+<section id="horizon"><div class="spread"><div><span class="eyebrow">02 &nbsp; / &nbsp; 360°</span><h2>高处四向环视</h2></div><p>每处使用同一机位。相邻方向相转 90°，水平视场 100°，保留 10° 重叠。</p></div>
+<div id="rings"></div></section>
+<section id="close"><span class="eyebrow">03 &nbsp; / &nbsp; DETAILS</span><h2>走近一点</h2><div id="details" class="deck"></div></section>
+<section id="measure"><div class="spread"><div><span class="eyebrow">04 &nbsp; / &nbsp; RTX 4070 SUPER &nbsp; · &nbsp; 621.14</span><h2>原生 1080p 实测</h2></div><a href="perf_lumen.json">性能数据 ↗</a></div>
+<div class="tableWrap"><table><thead><tr><th>地图</th><th>平均 FPS</th><th>P50 帧时</th><th>P95 帧时</th><th>UE 专用显存峰值</th><th>全卡峰值</th><th>帧时记录</th></tr></thead><tbody id="metrics"></tbody></table></div>
+<p>每图独立启动游戏，预热后在外景横移 240 帧，关闭垂直同步。全卡值包含其他程序。太和殿镜头启用了高空作业架和挖掘机。此处没有触发坍塌。</p>
+</section>
+<section id="sound"><div class="spread"><div><span class="eyebrow">05 &nbsp; / &nbsp; 48 kHz &nbsp; · &nbsp; STEREO</span><h2>主混音原声</h2></div><a href="audio_gain_check.json">采样数据 ↗</a></div>
+<p>录自 UE 主混音总线，未做归一化。先把外放音量调到舒适水平，再试听。</p>
+<div class="waveforms" id="players"></div></section>
+<footer class="spread"><span>按 ← → 切图，数字键 1–7 直达主图。旧版截图的机位、画幅和 HUD 可能不同。</span>
+<nav><a href="verify_formal_maps.json">地图回读</a><a href="capture_index.json">截图校验</a><a href="window_check.json">窗口记录</a><a href="acceptance.json">验收汇总</a></nav></footer>
+</main>
+<script>
+const audit=__DATA__, photos=audit.photos, byId=x=>document.getElementById(x);
+const stage=byId('stage'), hero=byId('hero');
+let idx=0,old=false;
+function zoom(on){
+  stage.classList.toggle('real',on);
+  byId('actual').textContent=on?'适应窗口':'原大 1:1';
+  if(on){stage.scrollLeft=(hero.naturalWidth-stage.clientWidth)/2; stage.scrollTop=(hero.naturalHeight-stage.clientHeight)/2}
+}
+function show(i,legacy=false,jump=false){
+ idx=(i+photos.length)%photos.length; const p=photos[idx]; old=legacy&&!!p.prior;zoom(false);
+ byId('code').textContent=p.label+'   /   '+p.place;byId('title').textContent=p.title;
+ byId('previous').hidden=!p.prior;byId('previous').textContent=old?'返回 Phase B':'查看旧版';
+ byId('caption').textContent=old?'旧版参考图，机位和构图有差异。':p.note;
+ byId('source').textContent=old?'旧版参考':'1920 × 1080   ·   DX12 / SM6   ·   LUMEN';
+ hero.src=old?p.prior:p.file;hero.alt=p.place+' · '+p.title;byId('raw').href=hero.src;
+ document.querySelectorAll('.card').forEach(c=>c.setAttribute('aria-current',+c.dataset.id===idx));
+ if(jump)byId('gallery').scrollIntoView({block:'start'});
+ history.replaceState(null,'','#photo-'+(idx+1));
+}
+function card(p,i,parent){
+ let b=document.createElement('button');b.className='card';b.dataset.id=i;
+ const img=new Image();img.src=p.file;img.alt=p.title;img.loading='lazy';
+ let name=document.createElement('span');name.textContent=p.short;b.append(img,name);b.onclick=()=>show(i,false,true);parent.append(b)
+}
+for(const [id,m] of Object.entries(audit.places)){
+ const e=document.createElement('div');e.className='rim';e.id='rim'+id;
+ let h=document.createElement('h3');h.textContent=m; e.append(h);byId('rings').append(e);
+}
+photos.forEach((p,i)=>card(p,i,byId(i<7?'strip':p.ring?'rim'+p.ring:'details')));
+byId('back').onclick=()=>show(idx-1);byId('next').onclick=()=>show(idx+1);
+byId('previous').onclick=()=>show(idx,!old);byId('actual').onclick=hero.onclick=()=>zoom(!stage.classList.contains('real'));
+byId('full').onclick=()=>{if(stage.requestFullscreen)stage.requestFullscreen();else window.open(hero.src)};
+document.addEventListener('keydown',e=>{
+ if(e.target.tagName==='AUDIO'||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(idx+(e.key==='ArrowRight'?1:-1),false,!document.fullscreenElement)}
+ if(/^[1-7]$/.test(e.key))show(Number(e.key)-1,false,!document.fullscreenElement);
+});
+for(const [code,x] of Object.entries(audit.maps)){
+ const cell=v=>'<td>'+v+'</td>';
+ byId('metrics').insertAdjacentHTML('beforeend','<tr>'+[x.name,x.avg_fps.toFixed(2),x.p50_ms.toFixed(2)+' ms',x.p95_ms.toFixed(2)+' ms',x.process_dedicated_MiB.peak.toFixed(0)+' MiB',x.board_MiB.peak+' MiB','<a href="'+code+'_lumen.csv">CSV ↗</a>'].map(cell).join('')+'</tr>');
+}
+for (const [c,x] of Object.entries(audit.sound)){
+ let panel=document.createElement('div');panel.className='track';byId('players').append(panel);
+ panel.innerHTML='<div class="audioTop"><h3>'+(c==='BM'?'玻璃展柜破裂':'太和殿连锁坍塌')+'</h3><button class="num">从动作前播放 ▶</button></div><p>全段 '+x.mix_peak.toFixed(3)+' &nbsp;·&nbsp; 动作段 '+x.action_peak.toFixed(3)+' &nbsp;·&nbsp; '+x.clip_samples+' 个削波样本</p>';
+ const player=new Audio(x.wav);player.controls=true;player.preload='metadata';panel.append(player);
+ panel.querySelector('button').onclick=()=>{player.currentTime=Math.max(0,x.action_start_s-.65);player.play()};
+ player.onplay=()=>document.querySelectorAll('audio').forEach(a=>{if(a!==player)a.pause()});
+}
+const index=Number(location.hash.split('photo-')[1]);show(index>0&&index<=photos.length?index-1:0);
+</script></body></html>

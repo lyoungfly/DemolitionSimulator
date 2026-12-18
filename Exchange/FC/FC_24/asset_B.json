@@ -1,0 +1,45 @@
+{
+  "source": "FC/FC_24/SM_FC_24_B.glb",
+  "sha256": "41cdc6fb2ac59aeae552bcfaec3a5b6b6532c5ac72dcc1490931f151fef5f68f",
+  "triangles": 4584,
+  "slots": [
+    "HM",
+    "VERDIGRIS",
+    "BR"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -0.6,
+      -0.6,
+      0.0
+    ],
+    [
+      0.6,
+      0.6,
+      1.6
+    ]
+  ],
+  "size_wdh_m": [
+    1.2,
+    1.2,
+    1.6
+  ],
+  "type_id": "FC_24",
+  "variant": "B",
+  "pivot": "base_center",
+  "zone_weight_bp": [
+    504,
+    1605,
+    2987,
+    2545,
+    1858,
+    501
+  ],
+  "parts_manifest": "FC/FC_24/parts_B.json",
+  "parts_sha256": "74121e632d8ac95b410ac0c920d062bdc9f8dacd13ac5266c1efb2f22814e225",
+  "topology_sha256": "2cd29b8057997ac2635226939622e0007ad3d6a9bdfae151f6f3b484011fda48",
+  "object_name": "嘉量"
+}

@@ -1,0 +1,374 @@
+{
+  "LS": {
+    "base": "C7BBA6",
+    "metal": 0,
+    "rough": 0.74,
+    "ior": 1.5
+  },
+  "MA": {
+    "base": "DCD7CB",
+    "metal": 0,
+    "rough": 0.38,
+    "ior": 1.5
+  },
+  "HM": {
+    "base": "D7D2C4",
+    "metal": 0,
+    "rough": 0.54,
+    "ior": 1.5
+  },
+  "GR": {
+    "base": "94887E",
+    "metal": 0,
+    "rough": 0.6,
+    "ior": 1.5
+  },
+  "GD": {
+    "base": "484A46",
+    "metal": 0,
+    "rough": 0.53,
+    "ior": 1.5
+  },
+  "RG": {
+    "base": "926F62",
+    "metal": 0,
+    "rough": 0.48,
+    "ior": 1.5
+  },
+  "WS": {
+    "base": "E4E1D7",
+    "metal": 0,
+    "rough": 0.62,
+    "ior": 1.5
+  },
+  "PL": {
+    "base": "D9D2C1",
+    "metal": 0,
+    "rough": 0.82,
+    "ior": 1.5
+  },
+  "PA": {
+    "base": "DDDFDC",
+    "metal": 0,
+    "rough": 0.38,
+    "ior": 1.5
+  },
+  "OAK": {
+    "base": "774223",
+    "metal": 0,
+    "rough": 0.42,
+    "ior": 1.5
+  },
+  "LAC": {
+    "base": "371F1C",
+    "metal": 0,
+    "rough": 0.2,
+    "ior": 1.5
+  },
+  "RED": {
+    "base": "9C2C22",
+    "metal": 0,
+    "rough": 0.34,
+    "ior": 1.5
+  },
+  "POLY": {
+    "base": "174C54",
+    "metal": 0,
+    "rough": 0.44,
+    "ior": 1.5
+  },
+  "TILE": {
+    "base": "CE861D",
+    "metal": 0,
+    "rough": 0.25,
+    "ior": 1.5
+  },
+  "CE": {
+    "base": "729F99",
+    "metal": 0,
+    "rough": 0.22,
+    "ior": 1.5
+  },
+  "BR": {
+    "base": "B67C43",
+    "metal": 1,
+    "rough": 0.36,
+    "ior": 1.5
+  },
+  "PAT": {
+    "base": "38635F",
+    "metal": 0,
+    "rough": 0.78,
+    "ior": 1.5
+  },
+  "IR": {
+    "base": "55565A",
+    "metal": 1,
+    "rough": 0.48,
+    "ior": 1.5
+  },
+  "GOLD": {
+    "base": "FFD47A",
+    "metal": 1,
+    "rough": 0.27,
+    "ior": 1.5
+  },
+  "GL": {
+    "base": "D9F0EE",
+    "metal": 0,
+    "rough": 0.07,
+    "ior": 1.52
+  },
+  "CR": {
+    "base": "EFF8FF",
+    "metal": 0,
+    "rough": 0.045,
+    "ior": 1.55
+  },
+  "FAB": {
+    "base": "C4AB80",
+    "metal": 0,
+    "rough": 0.84,
+    "ior": 1.5
+  },
+  "YEL": {
+    "base": "F4AC16",
+    "metal": 0,
+    "rough": 0.37,
+    "ior": 1.5
+  },
+  "STEEL": {
+    "base": "33383D",
+    "metal": 1,
+    "rough": 0.49,
+    "ior": 1.5
+  },
+  "RUB": {
+    "base": "24272A",
+    "metal": 0,
+    "rough": 0.79,
+    "ior": 1.5
+  },
+  "EDGE": {
+    "base": "ADB2B1",
+    "metal": 1,
+    "rough": 0.3,
+    "ior": 1.5
+  },
+  "DARK": {
+    "base": "252C34",
+    "metal": 0,
+    "rough": 0.56,
+    "ior": 1.5
+  },
+  "GLAZE": {
+    "base": "364F5A",
+    "metal": 0,
+    "rough": 0.16,
+    "ior": 1.5
+  },
+  "SAND": {
+    "base": "D1B789",
+    "metal": 0,
+    "rough": 0.62,
+    "ior": 1.5
+  },
+  "LEATHER": {
+    "base": "9B522A",
+    "metal": 0,
+    "rough": 0.55,
+    "ior": 1.5
+  },
+  "CLAY": {
+    "base": "B46135",
+    "metal": 0,
+    "rough": 0.54,
+    "ior": 1.5
+  },
+  "CAL": {
+    "base": "F5CD52",
+    "metal": 0,
+    "rough": 0.42,
+    "ior": 1.5
+  },
+  "SIGN": {
+    "base": "202A34",
+    "metal": 0,
+    "rough": 0.49,
+    "ior": 1.5
+  },
+  "FLAG": {
+    "base": "192534",
+    "metal": 0,
+    "rough": 0.66,
+    "ior": 1.5
+  },
+  "PLAZA": {
+    "base": "ACA899",
+    "metal": 0,
+    "rough": 0.77,
+    "ior": 1.5
+  },
+  "ASH": {
+    "base": "C58543",
+    "metal": 0,
+    "rough": 0.48,
+    "ior": 1.5
+  },
+  "CORE": {
+    "base": "4A514E",
+    "metal": 0,
+    "rough": 0.59,
+    "ior": 1.5
+  },
+  "PLAQUE": {
+    "base": "123389",
+    "metal": 0,
+    "rough": 0.44,
+    "ior": 1.5
+  },
+  "HEXI": {
+    "base": "174D51",
+    "metal": 0,
+    "rough": 0.48,
+    "ior": 1.5
+  },
+  "TABLET": {
+    "base": "E5AE30",
+    "metal": 0,
+    "rough": 0.4,
+    "ior": 1.5
+  },
+  "DRAGON": {
+    "base": "0E3746",
+    "metal": 0,
+    "rough": 0.42,
+    "ior": 1.5
+  },
+  "BROCADE": {
+    "base": "C29240",
+    "metal": 0,
+    "rough": 0.64,
+    "ior": 1.5
+  },
+  "BLUE": {
+    "base": "143966",
+    "metal": 0,
+    "rough": 0.46,
+    "ior": 1.5
+  },
+  "JADE": {
+    "base": "237564",
+    "metal": 0,
+    "rough": 0.45,
+    "ior": 1.5
+  },
+  "LAWN": {
+    "base": "547539",
+    "metal": 0,
+    "rough": 0.91,
+    "ior": 1.5
+  },
+  "LEAVES": {
+    "base": "244526",
+    "metal": 0,
+    "rough": 0.7,
+    "ior": 1.5
+  },
+  "RUG": {
+    "base": "8B2524",
+    "metal": 0,
+    "rough": 0.88,
+    "ior": 1.5
+  },
+  "BRICK": {
+    "base": "464441",
+    "metal": 0,
+    "rough": 0.37,
+    "ior": 1.5
+  },
+  "PARQUET": {
+    "base": "A57447",
+    "metal": 0,
+    "rough": 0.42,
+    "ior": 1.5
+  },
+  "LAND": {
+    "base": "424A3F",
+    "metal": 0,
+    "rough": 0.61,
+    "ior": 1.5
+  },
+  "DUSK": {
+    "base": "704125",
+    "metal": 0,
+    "rough": 0.58,
+    "ior": 1.5
+  },
+  "VERDIGRIS": {
+    "base": "32514A",
+    "metal": 0,
+    "rough": 0.46,
+    "ior": 1.5
+  },
+  "COPPER": {
+    "base": "DF9954",
+    "metal": 1,
+    "rough": 0.28,
+    "ior": 1.5
+  },
+  "TERRA": {
+    "base": "A66C46",
+    "metal": 0,
+    "rough": 0.84,
+    "ior": 1.5
+  },
+  "QUARRY": {
+    "base": "B8A083",
+    "metal": 0,
+    "rough": 0.86,
+    "ior": 1.5
+  },
+  "CHALK": {
+    "base": "F3EADA",
+    "metal": 0,
+    "rough": 0.82,
+    "ior": 1.5
+  },
+  "GLOW": {
+    "base": "FFF1CC",
+    "metal": 0,
+    "rough": 0.25,
+    "ior": 1.5
+  },
+  "USA": {
+    "base": "A01D2C",
+    "metal": 0,
+    "rough": 0.73,
+    "ior": 1.5
+  },
+  "CLOTH": {
+    "base": "E0B050",
+    "metal": 0,
+    "rough": 0.7,
+    "ior": 1.5
+  },
+  "SKYLIT": {
+    "base": "B1D1E5",
+    "metal": 0,
+    "rough": 0.29,
+    "ior": 1.5
+  },
+  "INK": {
+    "base": "151A21",
+    "metal": 0,
+    "rough": 0.32,
+    "ior": 1.5
+  },
+  "WATER": {
+    "base": "427D85",
+    "metal": 0,
+    "rough": 0.13,
+    "ior": 1.5
+  }
+}

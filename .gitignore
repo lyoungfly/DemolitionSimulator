@@ -1,0 +1,42 @@
+# Unreal build products, per-user settings, and save games
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/Build/
+/Content/Developers/
+/Content/Collections/
+/.vs/
+/.idea/
+/.vscode/
+*.sln
+*.suo
+*.VC.db
+*.sav
+*.log
+__pycache__/
+*.py[cod]
+/.tmp/
+/.codex*
+.env*
+
+# Versioned asset packs are published with the GitHub release.
+/Content/Demolition/
+/Exchange/**/*.glb
+/Exchange/**/*.blend*
+/Exchange/**/*.png
+/Exchange/**/*.wav
+/renders/
+/references/*
+!/references/manifest.json
+!/references/british_museum/
+/references/british_museum/*
+!/references/british_museum/BM07_rosetta_inscription.jpg
+
+# Keep local production records and capture buffers out of the published tree.
+/Trailer/*
+!/Trailer/scripts/
+!/Trailer/thumbs/
+!/Trailer/storyboard_contact_sheet.png
+/docs/ENV_CHECK.md
+/docs/*_REPORT.md

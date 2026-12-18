@@ -1,0 +1,716 @@
+[
+  {
+    "name": "SFX_Swing_Fist_01",
+    "loop": false,
+    "seconds": 0.20510416666666667,
+    "sha256": "bc6edaf948d3dfc4c788683463a0e8937a0f4ee4941cf2436918022540cebb5d"
+  },
+  {
+    "name": "SFX_Swing_Fist_02",
+    "loop": false,
+    "seconds": 0.1998125,
+    "sha256": "61702facc142c5e2ec018812c14245c259d2fc201f42699b85141e03bd411c22"
+  },
+  {
+    "name": "SFX_Swing_Fist_03",
+    "loop": false,
+    "seconds": 0.19641666666666666,
+    "sha256": "d15af400bfb6f698b711addf6ce9b6b73bb547da4350ae351cf185743d661f02"
+  },
+  {
+    "name": "SFX_Swing_Wood_01",
+    "loop": false,
+    "seconds": 0.323375,
+    "sha256": "b21daa038bea27a57fd9cc9237c2d47e4d7892df79d51cb586a4c2bf8866e5e5"
+  },
+  {
+    "name": "SFX_Swing_Wood_02",
+    "loop": false,
+    "seconds": 0.32866666666666666,
+    "sha256": "c8dd8359cab3e392642a79714fc570f858e4270b5e484b79992e02f4a9151a9f"
+  },
+  {
+    "name": "SFX_Swing_Wood_03",
+    "loop": false,
+    "seconds": 0.3461875,
+    "sha256": "3b32d0740bbb5ce7caf9bc563b859e635d2c99a86c62ca5091ddce37d3cfccf1"
+  },
+  {
+    "name": "SFX_Swing_Iron_01",
+    "loop": false,
+    "seconds": 0.38408333333333333,
+    "sha256": "483f9ba3837617274e03e46a238cb00f08f0acbcd4de44f8f5f78e274146be55"
+  },
+  {
+    "name": "SFX_Swing_Iron_02",
+    "loop": false,
+    "seconds": 0.40360416666666665,
+    "sha256": "724bd977819f9aa4168acc3066fae64847ae9724d7acb146c4092bc6f9c4576a"
+  },
+  {
+    "name": "SFX_Swing_Iron_03",
+    "loop": false,
+    "seconds": 0.3850625,
+    "sha256": "aaa453ecbb3687738c1b3ec30af9374ddfed95da4e72eb79b44e3bc630402945"
+  },
+  {
+    "name": "SFX_Swing_Heavy_01",
+    "loop": false,
+    "seconds": 0.51425,
+    "sha256": "fb2b959a748b219c2585586dc2f7f4c0bb02e0215e1077af000ffe42a0c36370"
+  },
+  {
+    "name": "SFX_Swing_Heavy_02",
+    "loop": false,
+    "seconds": 0.48672916666666666,
+    "sha256": "1fde9b116bddff848c020d8c642c9f43dfa4eda248702351082f815c0e7710c5"
+  },
+  {
+    "name": "SFX_Swing_Heavy_03",
+    "loop": false,
+    "seconds": 0.49602083333333336,
+    "sha256": "b93450ebcdf1a957d3f35c46350c3dff10bf26249b3ba473a32a0a692eb38c91"
+  },
+  {
+    "name": "SFX_Hit_G_01",
+    "loop": false,
+    "seconds": 0.63,
+    "sha256": "212963146ac89d2dea75b7f218149544c7542dce177f9978987cbdb1df2e660d"
+  },
+  {
+    "name": "SFX_Hit_G_02",
+    "loop": false,
+    "seconds": 0.63,
+    "sha256": "8c4007ae111105dcf6c5f444d304db5799ea038c4562efe9803e9ebc0dd5760f"
+  },
+  {
+    "name": "SFX_Hit_G_03",
+    "loop": false,
+    "seconds": 0.63,
+    "sha256": "cf4e27df9111f05cee2876e88aa914445896556b0e93b6b79f8be9c8b4762f81"
+  },
+  {
+    "name": "SFX_Hit_G_04",
+    "loop": false,
+    "seconds": 0.63,
+    "sha256": "76ae4b4da418c90282dc3f681aa4c9f8ed10ddd61975af533362418330a2607a"
+  },
+  {
+    "name": "SFX_Break_G_01",
+    "loop": false,
+    "seconds": 1.95,
+    "sha256": "49211fb40b7b076e4f3921123dae5b0ea539550be19331ac510d8e66f428512d"
+  },
+  {
+    "name": "SFX_Break_G_02",
+    "loop": false,
+    "seconds": 1.95,
+    "sha256": "d54fe85001eb1670c49e518358aa188f57f7606e62c711c6f174316617268436"
+  },
+  {
+    "name": "SFX_Break_G_03",
+    "loop": false,
+    "seconds": 1.95,
+    "sha256": "668b2125f7c8643055329f99bbf4fab527405ae0ded3c9f50eccf52d47e6d9f5"
+  },
+  {
+    "name": "SFX_Break_G_04",
+    "loop": false,
+    "seconds": 1.95,
+    "sha256": "cecbc00ee95147baf5637c38afca7306baa5c04879c7e4c2f29bfec47736ec61"
+  },
+  {
+    "name": "SFX_Crush_G_01",
+    "loop": false,
+    "seconds": 0.6,
+    "sha256": "b4e414202f9e0dc4ebdbdb2019a704587ed48a1f78653c2a9d0f7e74d6278d16"
+  },
+  {
+    "name": "SFX_Crush_G_02",
+    "loop": false,
+    "seconds": 0.6,
+    "sha256": "38b4e488ff078bdf232aeaa8faf167cd88b6ba314a044c88e65177cf6fa6a5b5"
+  },
+  {
+    "name": "SFX_Crush_G_03",
+    "loop": false,
+    "seconds": 0.6,
+    "sha256": "2c1399538b37dbd26a04bd62e18bc8443f01139202a75abf6a7f3d3acac6fe8b"
+  },
+  {
+    "name": "SFX_Hit_C_01",
+    "loop": false,
+    "seconds": 0.63,
+    "sha256": "169c4a5722b2715d14688d846bbfa39d18aa88664e6edf308a7dd200c99c48b4"
+  },
+  {
+    "name": "SFX_Hit_C_02",
+    "loop": false,
+    "seconds": 0.63,
+    "sha256": "160144fa314da5f5fa2b7e314f538aab5d9b1c996c03fd08d3d24a41df131d8e"
+  },
+  {
+    "name": "SFX_Hit_C_03",
+    "loop": false,
+    "seconds": 0.63,
+    "sha256": "3fc906655cc8c7952bc57c46a40271e492e56b1eecd6fc7eb98f34156fda0eb3"
+  },
+  {
+    "name": "SFX_Hit_C_04",
+    "loop": false,
+    "seconds": 0.63,
+    "sha256": "55d08f6a5ed76c40b9d2aef72ca49cdaa8969d76d88e9366e3e06b51a9a33054"
+  },
+  {
+    "name": "SFX_Break_C_01",
+    "loop": false,
+    "seconds": 1.95,
+    "sha256": "f67390a0e75b2071b666e0a71e5669e76693474802570ffea165320c084ec06c"
+  },
+  {
+    "name": "SFX_Break_C_02",
+    "loop": false,
+    "seconds": 1.95,
+    "sha256": "99b8989449257854b368e62b778b89905b821efcc06fe20c833552e0db59ae28"
+  },
+  {
+    "name": "SFX_Break_C_03",
+    "loop": false,
+    "seconds": 1.95,
+    "sha256": "34c76cae74786fd2c3fdd26949f173bdfd710c516b5455ac33e99f4f9f3450c0"
+  },
+  {
+    "name": "SFX_Break_C_04",
+    "loop": false,
+    "seconds": 1.95,
+    "sha256": "e82869eb3a6a105a499b18cf51b738e698a3b0f381c7a9e14359406da261056e"
+  },
+  {
+    "name": "SFX_Crush_C_01",
+    "loop": false,
+    "seconds": 0.6,
+    "sha256": "7160434b70163a1a64ebf4f2aa01b3b7fed5329fbbe4512e0f9c8e6fea1400a9"
+  },
+  {
+    "name": "SFX_Crush_C_02",
+    "loop": false,
+    "seconds": 0.6,
+    "sha256": "f1c0905aaadd513ff507917f1c366b470b0ddb8cfb42d5b13d5d4b6dfc9eb7b2"
+  },
+  {
+    "name": "SFX_Crush_C_03",
+    "loop": false,
+    "seconds": 0.6,
+    "sha256": "aaa05d3b02484d47793cb9fdd05e353a794fbd1868643f01e89383f351b23a8b"
+  },
+  {
+    "name": "SFX_Hit_W_01",
+    "loop": false,
+    "seconds": 0.63,
+    "sha256": "b4ecca59378ae35d5907cb47d34ebe8fbbcfcc9a3e9d911a342630fbdedec2a1"
+  },
+  {
+    "name": "SFX_Hit_W_02",
+    "loop": false,
+    "seconds": 0.63,
+    "sha256": "e87710c0458efa39a3c5c042bba155b9aac94dae10e5a0608bca7285bf2d0ad4"
+  },
+  {
+    "name": "SFX_Hit_W_03",
+    "loop": false,
+    "seconds": 0.63,
+    "sha256": "3686463390086d08dae7871b567dc0029976921df108d5192f375d4bc1c1f512"
+  },
+  {
+    "name": "SFX_Hit_W_04",
+    "loop": false,
+    "seconds": 0.63,
+    "sha256": "45d2e3c32a0368b923d066cafc43a10a99b8a0352b8600e1fc45926b679803b6"
+  },
+  {
+    "name": "SFX_Break_W_01",
+    "loop": false,
+    "seconds": 1.95,
+    "sha256": "9707c00952f8848b433c6b393e0130c2576c84af5086c1d7f771c5025b0cb9e4"
+  },
+  {
+    "name": "SFX_Break_W_02",
+    "loop": false,
+    "seconds": 1.95,
+    "sha256": "c7931f21cd36992c882edc92f502514a25f94429248905d371240b4957c4764a"
+  },
+  {
+    "name": "SFX_Break_W_03",
+    "loop": false,
+    "seconds": 1.95,
+    "sha256": "4559da8c65854bbb818a2617f708479ae4b676ebb585964b631f5c98fc6ec655"
+  },
+  {
+    "name": "SFX_Break_W_04",
+    "loop": false,
+    "seconds": 1.95,
+    "sha256": "92c63abf192f589c59b5c498d333fcd7aa088cbf9a13ca5744fdd51dd6be3e44"
+  },
+  {
+    "name": "SFX_Crush_W_01",
+    "loop": false,
+    "seconds": 0.6,
+    "sha256": "b3cab8459eb07295b9be9e4b1a1c20b4d73cdb6ea5a497f79128ba938d7e84ff"
+  },
+  {
+    "name": "SFX_Crush_W_02",
+    "loop": false,
+    "seconds": 0.6,
+    "sha256": "9a82a0f5d8e7d5e7c1cf189b9bfc61950da2f6d06d31662bd64a20cd4239a8ab"
+  },
+  {
+    "name": "SFX_Crush_W_03",
+    "loop": false,
+    "seconds": 0.6,
+    "sha256": "d4bcb59ffced65582666c24db1c7faa4bc65ec414fb78f22de190fbf98b92d01"
+  },
+  {
+    "name": "SFX_Hit_S_01",
+    "loop": false,
+    "seconds": 0.63,
+    "sha256": "4e1950f6941f625a343745328cc08057355a1d5fbfa60e60236323f22503e18c"
+  },
+  {
+    "name": "SFX_Hit_S_02",
+    "loop": false,
+    "seconds": 0.63,
+    "sha256": "f0cc99bea04910246d2c99a9c44664284b76eeb1ff59be3ab8e5e027ae4aae60"
+  },
+  {
+    "name": "SFX_Hit_S_03",
+    "loop": false,
+    "seconds": 0.63,
+    "sha256": "03d4c23e3d435346841a61a7a97bf4dc0499ac2abdee2ffb4899e23404405959"
+  },
+  {
+    "name": "SFX_Hit_S_04",
+    "loop": false,
+    "seconds": 0.63,
+    "sha256": "5976f75a5370036c5d7f3d3b6deec64dda827538ddf3af43baf1e3bfde4f3dd1"
+  },
+  {
+    "name": "SFX_Break_S_01",
+    "loop": false,
+    "seconds": 1.95,
+    "sha256": "769d5686c29a4bfbca1c110809e974f64e846dc433ce9b2e7b740b6615228d1a"
+  },
+  {
+    "name": "SFX_Break_S_02",
+    "loop": false,
+    "seconds": 1.95,
+    "sha256": "c207c84495454a51af6ad8fc74da1e8fc49af5e5abb13dcaae0763b0de062982"
+  },
+  {
+    "name": "SFX_Break_S_03",
+    "loop": false,
+    "seconds": 1.95,
+    "sha256": "1884f7a8426f0b18c88b6328a1c53fc39126e1478d00355a7c68dba01b4dfc0d"
+  },
+  {
+    "name": "SFX_Break_S_04",
+    "loop": false,
+    "seconds": 1.95,
+    "sha256": "8062f4b0a2ac9745061a45bed77060189d2d03210cc82869b48c20fc66b6729c"
+  },
+  {
+    "name": "SFX_Crush_S_01",
+    "loop": false,
+    "seconds": 0.6,
+    "sha256": "88eeb077fea0732006b6793ecf527834f3f472c803cb49af3b6be457a099387a"
+  },
+  {
+    "name": "SFX_Crush_S_02",
+    "loop": false,
+    "seconds": 0.6,
+    "sha256": "6406dbff7fd91127cc7cd81c88108ca2b60fff888ea34713858782e0be8680d9"
+  },
+  {
+    "name": "SFX_Crush_S_03",
+    "loop": false,
+    "seconds": 0.6,
+    "sha256": "23795fa059c57722263c5f825e941df2cdd165f510d28f04de8fa30c7c96f3fc"
+  },
+  {
+    "name": "SFX_Hit_H_01",
+    "loop": false,
+    "seconds": 0.63,
+    "sha256": "2710d22e6e8c6b4b71bf7167754d107908ca14c7338e86463751df1828b856c5"
+  },
+  {
+    "name": "SFX_Hit_H_02",
+    "loop": false,
+    "seconds": 0.63,
+    "sha256": "b02d0eed439273837336b248c7721c265edf28b3b18099c76683569329bdc393"
+  },
+  {
+    "name": "SFX_Hit_H_03",
+    "loop": false,
+    "seconds": 0.63,
+    "sha256": "7d986e7cd8c63554ba8fc044b6b5b63f44be6673c87bbfd8f82a4c283fc03e12"
+  },
+  {
+    "name": "SFX_Hit_H_04",
+    "loop": false,
+    "seconds": 0.63,
+    "sha256": "75518a70255588df9c24cd691eae2f10c3ad97b6fba96faa8c473797d480d866"
+  },
+  {
+    "name": "SFX_Break_H_01",
+    "loop": false,
+    "seconds": 1.95,
+    "sha256": "5f1f3d6f07be56d7faa824cc6acef5a361e5eef4477ef31973753ce6acdbe532"
+  },
+  {
+    "name": "SFX_Break_H_02",
+    "loop": false,
+    "seconds": 1.95,
+    "sha256": "35382d3b5ec35cc1af1bd268e001877229c83d17854d72de0430bfc0ded8f03d"
+  },
+  {
+    "name": "SFX_Break_H_03",
+    "loop": false,
+    "seconds": 1.95,
+    "sha256": "b3fa75283f29cc016934797095ae4e5be7f46f39a1abfef3ae7fc374109d9085"
+  },
+  {
+    "name": "SFX_Break_H_04",
+    "loop": false,
+    "seconds": 1.95,
+    "sha256": "2b6a95656901df0f2d1236b9c01fee4d9e2a27be1ba29c9431a3eb25f0132e4c"
+  },
+  {
+    "name": "SFX_Crush_H_01",
+    "loop": false,
+    "seconds": 0.6,
+    "sha256": "b47d95e92eee162997dd8acd61594b31a7c682116aaaf143effe071f0255f729"
+  },
+  {
+    "name": "SFX_Crush_H_02",
+    "loop": false,
+    "seconds": 0.6,
+    "sha256": "80d16067378813c78d4e2067bbe12a84e1be728230f00f0ad4e34e0e8174b7af"
+  },
+  {
+    "name": "SFX_Crush_H_03",
+    "loop": false,
+    "seconds": 0.6,
+    "sha256": "c6bae07cc0bb2681209e35dce857237074e58a456c25bea6caa897151017c29d"
+  },
+  {
+    "name": "SFX_Hit_M_01",
+    "loop": false,
+    "seconds": 1.3,
+    "sha256": "3d24dd5075c6c84f29b23cb188f720576284ae87248bce7db3ab4f68b4c95536"
+  },
+  {
+    "name": "SFX_Hit_M_02",
+    "loop": false,
+    "seconds": 1.3,
+    "sha256": "ecda86549cd31dfe01530a7b745bf157eb6939556e8e50b96316139b671d969a"
+  },
+  {
+    "name": "SFX_Hit_M_03",
+    "loop": false,
+    "seconds": 1.3,
+    "sha256": "050af824531e7b3a9e2345f2445a81e5dbc46014b853751856cabfb5cb0b2cab"
+  },
+  {
+    "name": "SFX_Hit_M_04",
+    "loop": false,
+    "seconds": 1.3,
+    "sha256": "feb65fe7172436faa09e9718b359b4ba67a0bc1401d1ff2f6af414a31d4d36f9"
+  },
+  {
+    "name": "SFX_Break_M_01",
+    "loop": false,
+    "seconds": 2.62,
+    "sha256": "4b199b26eeb354a150a0dd61740dcceae05cab904445ba149eb44e6df3bc26b3"
+  },
+  {
+    "name": "SFX_Break_M_02",
+    "loop": false,
+    "seconds": 2.62,
+    "sha256": "234110ac01eb41bb97b2bb4bafa1571bb8aaa78b6d87e417e7c92a528919954e"
+  },
+  {
+    "name": "SFX_Break_M_03",
+    "loop": false,
+    "seconds": 2.62,
+    "sha256": "cb2adced84caef94b879572b56f0584d76181b9b931390c9a5c08ed39e85b5f6"
+  },
+  {
+    "name": "SFX_Break_M_04",
+    "loop": false,
+    "seconds": 2.62,
+    "sha256": "65e4a81030a195e2ad12649c6a8662bfb1a51fa4500340c02a3764ac359cf708"
+  },
+  {
+    "name": "SFX_Crush_M_01",
+    "loop": false,
+    "seconds": 1.27,
+    "sha256": "f7212953bef4ecd6dfd1a1f6e4159ae5cc35fec8aa8aeb5790d521899d420684"
+  },
+  {
+    "name": "SFX_Crush_M_02",
+    "loop": false,
+    "seconds": 1.27,
+    "sha256": "f761d66fbe73b0792ed2633f4b136b3f493a464eb3c820bbe27f6dab0f24faff"
+  },
+  {
+    "name": "SFX_Crush_M_03",
+    "loop": false,
+    "seconds": 1.27,
+    "sha256": "755a48b878ea7280a85bcbe881623e61557511faa9b2a6e121f66621f2ebf541"
+  },
+  {
+    "name": "SFX_Collapse_01",
+    "loop": false,
+    "seconds": 2.5417083333333332,
+    "sha256": "790ccd6dc2937429e9d59deba16db84c7f4206a465dd40674dfd02f05f5b9615"
+  },
+  {
+    "name": "SFX_Debris_G_01",
+    "loop": false,
+    "seconds": 0.85,
+    "sha256": "4e31c5c85fcfcc7a0a672ae90be224a0da7bc7ce007d7f756989ac7aa967ff2d"
+  },
+  {
+    "name": "SFX_Debris_W_01",
+    "loop": false,
+    "seconds": 0.85,
+    "sha256": "52e449ed4190723f2cbe624ebc35a41fec75ee748d7c88af15c760abc83e8837"
+  },
+  {
+    "name": "SFX_Debris_M_01",
+    "loop": false,
+    "seconds": 0.85,
+    "sha256": "ce3831cc850333a759911ce06854a851fa39d4b6cdd8bf5e4b597bd9fe6c6d1f"
+  },
+  {
+    "name": "SFX_Reject_01",
+    "loop": false,
+    "seconds": 0.43,
+    "sha256": "412e78926b6560932f3d3a38db8467065048bdcf130f9b9de6b16ab3cea1b0ad"
+  },
+  {
+    "name": "SFX_Step_01",
+    "loop": false,
+    "seconds": 0.34,
+    "sha256": "df9a834ead5942f36437be7cda553b24163b5d28276d2dcb777d0a257ee6eb1e"
+  },
+  {
+    "name": "SFX_Collapse_02",
+    "loop": false,
+    "seconds": 2.6795,
+    "sha256": "992326e65e0768644880c57b360e4e9d5d4acfcf5345dad5af9e477cfce31763"
+  },
+  {
+    "name": "SFX_Debris_G_02",
+    "loop": false,
+    "seconds": 0.85,
+    "sha256": "57b81434bea7ca616fe88390aff38d210d477e95534469d8faf3820e72139dc3"
+  },
+  {
+    "name": "SFX_Debris_W_02",
+    "loop": false,
+    "seconds": 0.85,
+    "sha256": "d7b2f2b2a398cd6331cdde34dc16b76857215cd8cf95783e8e6db33e480b8816"
+  },
+  {
+    "name": "SFX_Debris_M_02",
+    "loop": false,
+    "seconds": 0.85,
+    "sha256": "b2c34281bae386a9ea5a27c555537da459a65a487eaf917a492a87ecb4c44adb"
+  },
+  {
+    "name": "SFX_Reject_02",
+    "loop": false,
+    "seconds": 0.43,
+    "sha256": "f63932a4956feb7e6e0ba74d7e7f329373ea12dd04fcea87c7a9ec09494119c1"
+  },
+  {
+    "name": "SFX_Step_02",
+    "loop": false,
+    "seconds": 0.34,
+    "sha256": "33e3d4069f94059fd8775095ddde7cbcfed1eaab8cc417a22fb70b43f737f78d"
+  },
+  {
+    "name": "SFX_Collapse_03",
+    "loop": false,
+    "seconds": 3.3422916666666667,
+    "sha256": "93930a61873691e2ca346fef5eaa140e5c91fd0cf2bab51c35c747c2576825a1"
+  },
+  {
+    "name": "SFX_Debris_G_03",
+    "loop": false,
+    "seconds": 0.85,
+    "sha256": "2b7207990972fc605a115e1e8352b01b048dd5168840be3cb02cd3f204cf29ff"
+  },
+  {
+    "name": "SFX_Debris_W_03",
+    "loop": false,
+    "seconds": 0.85,
+    "sha256": "2811f43f12f42d40994d7af68f7af5b5d24cd6783efd2c85d76fcf3cecafeca6"
+  },
+  {
+    "name": "SFX_Debris_M_03",
+    "loop": false,
+    "seconds": 0.85,
+    "sha256": "632f84962c15a8971eea594c18f8d8c4cddec09498cb06c0d1be00dde3b514ea"
+  },
+  {
+    "name": "SFX_Reject_03",
+    "loop": false,
+    "seconds": 0.43,
+    "sha256": "53caf61626d95ed4f5104d79d6c12c5d84f91f637da2b1ea0c5c527a713ae8c1"
+  },
+  {
+    "name": "SFX_Step_03",
+    "loop": false,
+    "seconds": 0.34,
+    "sha256": "8da9c27089a932ac9acad40ce844700433f0840b95b4a4586ac2c80ea44ef8ff"
+  },
+  {
+    "name": "SFX_Collapse_04",
+    "loop": false,
+    "seconds": 3.3310416666666667,
+    "sha256": "12cafa2b9f7ac1e80bda3dae1c400f9ecf7ef28c1929223aa05a66c7026437c6"
+  },
+  {
+    "name": "SFX_Debris_G_04",
+    "loop": false,
+    "seconds": 0.85,
+    "sha256": "56d0a437646566d8ab88a1b5239a6d744b84757500b19140e7b36b3813650346"
+  },
+  {
+    "name": "SFX_Debris_W_04",
+    "loop": false,
+    "seconds": 0.85,
+    "sha256": "d6b29896d282b3db0fb36175a0ed41c4eecf24e858db0aec0f341f6900708186"
+  },
+  {
+    "name": "SFX_Debris_M_04",
+    "loop": false,
+    "seconds": 0.85,
+    "sha256": "6fb3b9a9ee486ed6c9c592ac9d2a6622011cd8a1867fba2fca84931f702ae72b"
+  },
+  {
+    "name": "SFX_Reject_04",
+    "loop": false,
+    "seconds": 0.43,
+    "sha256": "55039c9113fd430a1bce1d0dccaa54322e1a82d0288b7813028e0aeff19d46b3"
+  },
+  {
+    "name": "SFX_Step_04",
+    "loop": false,
+    "seconds": 0.34,
+    "sha256": "dff9deffb2db19bee6b5d47dd2b0865f9187670f3257c7dd7c0ff53533aa274c"
+  },
+  {
+    "name": "SFX_Excavator_Diesel",
+    "loop": true,
+    "seconds": 4.0,
+    "sha256": "e5ed522b7c4362b6a5dde7478575066ab20cd1f5c5ec6ad06d4f863243c36b9c"
+  },
+  {
+    "name": "SFX_Excavator_Hydraulic",
+    "loop": true,
+    "seconds": 4.0,
+    "sha256": "3ae9308e6c9881974d5888eb5782aa4eebedf0c7df8cccfad43b9276b5db04b4"
+  },
+  {
+    "name": "SFX_Excavator_Track",
+    "loop": true,
+    "seconds": 4.0,
+    "sha256": "8e132cf169a680975de184f873b55cdb3dac6f298142c2b2b68521b5fad67650"
+  },
+  {
+    "name": "SFX_Ambient_0",
+    "loop": true,
+    "seconds": 9.0,
+    "sha256": "53629f350bdb023a45e06cad4d67f162d11078c398508fa73c19dff96c520683"
+  },
+  {
+    "name": "SFX_Ambient_1",
+    "loop": true,
+    "seconds": 9.0,
+    "sha256": "58d728d7db8845e8971e9154208d9ad26e9d9c85862938f62c075328aefc5c96"
+  },
+  {
+    "name": "SFX_Ambient_2",
+    "loop": true,
+    "seconds": 9.0,
+    "sha256": "a74a40e35c53abe19057600f5d3d468df730d2f3ebb3a5905bdc3d752ecd0ff3"
+  },
+  {
+    "name": "SFX_Charge_Tension",
+    "loop": true,
+    "seconds": 4.0,
+    "sha256": "60c15698fc8924c7ab6b857190446a6a7507e0cb1c430ab0a79791d53fc62fc4"
+  },
+  {
+    "name": "SFX_Excavator_Bucket",
+    "loop": false,
+    "seconds": 1.65,
+    "sha256": "0749e65a6cd5e2ed43271939e7b1afcc7e1cce3100bfb694e041272296a09e6d"
+  },
+  {
+    "name": "SFX_Excavator_Enter",
+    "loop": false,
+    "seconds": 1.65,
+    "sha256": "fa417caf379ffa188ee518ba2990095af21e25a56f352eb55c47eb1a57307821"
+  },
+  {
+    "name": "SFX_Excavator_Exit",
+    "loop": false,
+    "seconds": 0.64,
+    "sha256": "6a11322115500523026d9a9b3e7b6672cc46cfd7848d459f56ed60d268a2628e"
+  },
+  {
+    "name": "SFX_UI_Cash",
+    "loop": false,
+    "seconds": 0.61,
+    "sha256": "790367c263b1020d00a224edb588ab0de296a27a8ac1cdc2355cbb730d5de4b7"
+  },
+  {
+    "name": "SFX_UI_Treasure",
+    "loop": false,
+    "seconds": 0.895,
+    "sha256": "1ba16f8dd3ca23bdcc16b2ee69a171ecd871560e8682e2f3e37e427cb6bfbb4b"
+  },
+  {
+    "name": "SFX_UI_Upgrade",
+    "loop": false,
+    "seconds": 0.895,
+    "sha256": "4ef325526ad7d5c5da65d76765211bb0099330828d6cfbd6f7881718f348a937"
+  },
+  {
+    "name": "SFX_UI_Travel",
+    "loop": false,
+    "seconds": 0.705,
+    "sha256": "60ea9e0dc9cc173920c58d4846bd91a7990a6c573250a3cff20e213eef6da9ea"
+  },
+  {
+    "name": "SFX_UI_Save",
+    "loop": false,
+    "seconds": 0.61,
+    "sha256": "8be75818429b6cccb6019bc38a515081cc913f0e52a6fe34dbe781a436403aa5"
+  },
+  {
+    "name": "SFX_UI_Open",
+    "loop": false,
+    "seconds": 0.61,
+    "sha256": "bc8c6de91ed31001b7dcecfd0cebfb9767f490f101ea0bdca5f8a725b9f0711d"
+  },
+  {
+    "name": "SFX_UI_Close",
+    "loop": false,
+    "seconds": 0.61,
+    "sha256": "e5689eae7bd4f3fd11cf2e01c1480bbce7a974f78a4d1b4c0b0ff84fe7c8a954"
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "source": "WH/WH_09/SM_WH_09_B.glb",
+  "sha256": "41f2345e56e2ba913054ff4d1450460857af17ff66b63393034b96fa4f9fcc4b",
+  "triangles": 3500,
+  "slots": [
+    "WS",
+    "PA"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -1.8250000000000002,
+      -0.377,
+      0.0
+    ],
+    [
+      1.8250000000000002,
+      0.45,
+      6.1
+    ]
+  ],
+  "size_wdh_m": [
+    3.6500000000000004,
+    0.827,
+    6.1
+  ],
+  "type_id": "WH_09",
+  "variant": "B",
+  "pivot": "facade_lower",
+  "zone_weight_bp": [
+    1971,
+    1562,
+    1806,
+    2510,
+    2151
+  ],
+  "parts_manifest": "WH/WH_09/parts_B.json",
+  "parts_sha256": "5c31c6879da03bf77a2f20b820af0bf1a95caa02b1fbfd895cb5947774c4d412",
+  "topology_sha256": "c0102bf5fd509e63dd094fcba44562baf7bdd1b4af60a30488ed21b620f0976b",
+  "crown": "bow"
+}

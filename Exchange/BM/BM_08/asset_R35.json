@@ -1,0 +1,48 @@
+{
+  "source": "BM/BM_08/SM_BM_08_R35.glb",
+  "sha256": "2341c8480407fc5afc64a3fe5f333108cda416d58094e0a76bdb9a71d45ea05a",
+  "triangles": 552,
+  "slots": [
+    "GL"
+  ],
+  "source_unit": "m",
+  "source_axis": "glTF RH Y-up (u,h,-v)",
+  "exporter": "Demolition / Blender 5.1.2",
+  "bounds_m": [
+    [
+      -2.28460316766391,
+      -35.527403098844395,
+      0.0
+    ],
+    [
+      2.2846031676639065,
+      35.527403098844395,
+      0.9251144457993519
+    ]
+  ],
+  "size_wdh_m": [
+    4.5692063353278165,
+    71.05480619768879,
+    0.9251144457993519
+  ],
+  "type_id": "BM_08",
+  "variant": "R35",
+  "pivot": "base_center",
+  "zone_weight_bp": [
+    2901,
+    2330,
+    2314,
+    2455
+  ],
+  "parts_manifest": "BM/BM_08/parts_R35.json",
+  "parts_sha256": "2d4665c3a863053212e63e3cfa089a20c4a5145a9b7abf211b13204d3e914392",
+  "topology_sha256": "28c6ac03edcfb47149f90db803055cfef80d18cc37d9b23b385749d1d7dc2132",
+  "offset_m": [
+    -30.23689242154404,
+    -3.995018823689234,
+    18.4
+  ],
+  "zone_index": 35,
+  "panel_count": 69,
+  "thickness_m": 0.03876
+}

@@ -1,0 +1,14 @@
+carry iron
+fly lawn 90 -5420 -1205 245 -5590 1160 427 -1290 -279 679 -1180 138 845 87 82
+hand crystal WH.East.WH_13.0001 2 83 0 4 23 42
+hand desk WH.Oval.WH_17.0001 3 156 235 3 31 -64
+hand marble WH.East.WH_14.0003 3 116 -1 5 -41
+store white
+earn WH.East.WH_20.0001 3
+earn WH.East.WH_13.0002 3
+earn WH.East.WH_13.0003 3
+buy 4
+seat
+bucket southA WH.Residence.WH_01.0003 132 30 -25 -5
+wait 2
+bucket southB WH.Residence.WH_01.0002 155 30 37 -4
